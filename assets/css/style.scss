@@ -85,3 +85,22 @@
     font-size: 0.85em;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Posts: keep wide content from making the whole page scroll sideways
+   --------------------------------------------------------------------------- */
+
+/* Long display equations scroll on their own instead of widening the page. */
+.MJXc-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+@media (max-width: 600px) {
+  /* Wide tables scroll horizontally inside their own box on phones. */
+  #main_content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
