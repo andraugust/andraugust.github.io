@@ -177,7 +177,7 @@ $$
 \psi(x) = \bk{x}{\Psi}
 $$
 
-The probability of measuring a continuous eigenvalue is analogous to the discrete case—it's $$\psi^*(x)\psi(x)$$, the probability _density_ for the random variable $$x$$. Because this is a density, the probability of measuring any single value is zero; we should instead talk about the probability of measuring a value in a small region $$dx$$ around $$x$$, which is $$|\psi(x)|^2\,dx$$.
+The probability of measuring a continuous eigenvalue is analogous to the discrete case—it's $$\psi^*(x)\psi(x)$$, the probability _density_ for the random variable $$x$$. Because this is a density, the probability of measuring any single value is zero; we should instead talk about the probability of measuring a value in a small region $$dx$$ around $$x$$, which is $$\lvert\psi(x)\rvert^2\,dx$$.
 
 ### Continuous Operators
 
@@ -244,7 +244,7 @@ $$
 $$
 
 
-This states the obvious fact that if a particle is measured at $$x_0$$ then it's only at $$x_0$$. Note that $$\delta(x-x_0)$$ is not square-integrable, so position eigenstates can't be normalized in the usual sense $$\int |\psi|^2\,dx = 1$$. Instead they're normalized in the distributional sense $$\bk{x'}{x} = \delta(x-x')$$, which is consistent with treating $$\delta$$ as a distribution that belongs inside an integral:
+This states the obvious fact that if a particle is measured at $$x_0$$ then it's only at $$x_0$$. Note that $$\delta(x-x_0)$$ is not square-integrable, so position eigenstates can't be normalized in the usual sense $$\int \lvert\psi\rvert^2\,dx = 1$$. Instead they're normalized in the distributional sense $$\bk{x'}{x} = \delta(x-x')$$, which is consistent with treating $$\delta$$ as a distribution that belongs inside an integral:
 
 
 $$
