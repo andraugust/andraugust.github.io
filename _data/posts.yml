@@ -74,7 +74,7 @@
 - page: fmow
   title: "Satellite Image Classification"
   date: "12/2017"
-  thumb: index_icons/classification.png
+  thumb: index_icons/satellite.png
   alt: "Satellite Image Classification thumbnail"
   blurb: "Classifying objects in satellite images, from the Functional Map of the World dataset."
 
