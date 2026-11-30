@@ -2,3 +2,86 @@
 ---
 
 @import "jekyll-theme-slate";
+
+/* ---------------------------------------------------------------------------
+   Homepage
+   --------------------------------------------------------------------------- */
+
+.home-quote {
+  margin: 0.5em 0 2.5em;
+  padding: 0 0 0 20px;
+  border-left: 3px solid #4a4f53;
+}
+.home-quote blockquote {
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: #e7e6e3;
+  font-size: 1.1em;
+  font-style: italic;
+}
+.home-quote figcaption {
+  margin-top: 0.4em;
+  color: #8f8a83;
+  font-size: 0.85em;
+}
+
+.post-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 2em;
+}
+.post-thumb {
+  flex-shrink: 0;
+  display: block;
+}
+.post-thumb img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  margin: 0;
+  padding: 0;            /* the theme pads every img, which hid the rounded corners */
+  object-fit: cover;
+  border-radius: 6px;
+}
+.post-item h2 {
+  margin: 0 0 0.25em;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+.post-item h2 a {
+  color: #e7e6e3;
+}
+.post-item h2 a:hover,
+.post-item h2 a:focus,
+.post-item:hover h2 a {
+  color: #53aef3;
+}
+.post-item p {
+  margin: 0;
+}
+.post-item .post-date {
+  margin-bottom: 0.4em;
+  color: #8f8a83;
+  font-size: 0.8em;
+}
+
+@media (max-width: 600px) {
+  .post-item {
+    gap: 14px;
+    margin-bottom: 1.6em;
+  }
+  .post-thumb img {
+    width: 88px;
+    height: 88px;
+  }
+  .post-item h2 {
+    font-size: 19px;
+  }
+  .post-item p {
+    font-size: 0.85em;
+  }
+}
