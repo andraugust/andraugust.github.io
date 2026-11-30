@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Linear Control Systems"
+published: false
+---
+
 # Linear Control Systems
 
 ## Introduction

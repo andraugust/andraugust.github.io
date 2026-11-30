@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "TLDR: CNN Texture Bias"
+description: "A summary of the paper ImageNet-trained CNNs are biased toward texture; increasing shape bias increases accuracy and robustness by Geirhos et al, 2019."
 ---
 
 # TLDR: "ImageNet-trained CNNs are biased toward texture; increasing shape bias increases accuracy and robustness", Geirhos et al, 2019

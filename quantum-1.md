@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Quantum Mechanics Part I: States & Principles"
+description: "On the foundations of quantum mechanics: principles, state representations, measurements."
 ---
 
 # Quantum Mechanics Part I: States & Principles

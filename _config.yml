@@ -1,10 +1,27 @@
-title:
-headline:
-description: Turtle's at the Bottom - Andrew August's Notebook
-show_downloads: true
-google_analytics: true
+title: Turtles at the Bottom
+description: Andrew August's Notebook
+url: https://turtles-at-the-bottom.com
+author: Andrew August
+lang: en-US
 theme: jekyll-theme-slate
 big_title: Turtles at the Bottom 🐢
 little_title: Andrew August's Notebook
+
 plugins:
+  - jekyll-seo-tag
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - make_songbook.py
+  - song_template.html
+  - songbook_template.html
+  - hiring-problem/*.py

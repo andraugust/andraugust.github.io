@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "The Hiring Problem"
+description: "A toy problem about optimizing the trade-off between information collection and lost opportunity, in the context of recruiting."
 ---
 
 # The Hiring Problem

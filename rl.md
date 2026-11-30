@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Reinforcement Learning IRL"
+description: "An Arduino robot that learns to crawl using reinforcement learning, with a video about RL and how it's implemented in the robot."
 ---
 
 # Reinforcement Learning IRL
