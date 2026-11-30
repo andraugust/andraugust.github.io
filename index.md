@@ -105,19 +105,6 @@ layout: default
 
 
 <div style="display: flex; gap: 20px; align-items: flex-start; margin-bottom: 2.5em;">
-  <a href="platformio-notes.html" style="flex-shrink: 0; display: block;">
-    <img src="index_icons/arduino.png" alt="PlatformIO Notes thumbnail" style="width: 160px; height: 160px; object-fit: cover; border-radius: 6px; display: block;">
-  </a>
-  <div>
-    <h2 style="margin-top: 0; margin-bottom: 0.2em;"><a href="platformio-notes.html">PlatformIO Notes</a></h2>
-    <p style="opacity:0.5; margin: 0 0 0.5em 0;">02/2020</p>
-    <p style="margin: 0;">PlatformIO is an IDE for Arduino that supports environments and command-line uploads, but more importantly it has code completion and inspections, which the default Arduino IDE doesn't have.</p>
-  </div>
-</div>
-
-
-
-<div style="display: flex; gap: 20px; align-items: flex-start; margin-bottom: 2.5em;">
   <a href="hiring-problem.html" style="flex-shrink: 0; display: block;">
     <img src="index_icons/hiring.png" alt="The Hiring Problem thumbnail" style="width: 160px; height: 160px; object-fit: cover; border-radius: 6px; display: block;">
   </a>
