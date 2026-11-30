@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Notes on Statistical Thermodynamics"
+description: "On the emergence of thermodynamics from microscopic motion."
 ---
 
 # Notes on Statistical Thermodynamics

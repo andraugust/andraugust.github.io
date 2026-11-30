@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Solving Threes"
+description: "The optimal policy for the dice game Threes."
 ---
 
 # Solving Threes

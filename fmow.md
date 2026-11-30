@@ -1,10 +1,12 @@
 ---
 layout: default
+title: "Satellite Image Classification on the FMoW Dataset"
+description: "Classifying objects in satellite images, from the Functional Map of the World dataset."
 ---
 
 <link rel="stylesheet" type="text/css" media="all" href="quote.css" />
 
-# Sattelite Image Classification on the FMoW Dataset
+# Satellite Image Classification on the FMoW Dataset
 
 The Functional Map of the World dataset (FMoW) is a satellite image dataset recently released by IARPA.  Each image in the dataset contains a bounding box over an object of interest and the goal is to train a classifier to correctly label bounding boxes.  This post lists some observations I've made while working with FMoW.
 

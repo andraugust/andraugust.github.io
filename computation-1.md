@@ -1,3 +1,9 @@
+---
+layout: default
+title: "Computation Part I: Models of Computation"
+published: false
+---
+
 ## Computation Part I: Models of computation
 
 The questions I want to answer here are:

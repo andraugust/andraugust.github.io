@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "PlatformIO Notes"
+published: false
 ---
 
 # PlatformIO Notes

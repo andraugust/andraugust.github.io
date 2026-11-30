@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Classical Mechanics"
+description: "Notes on forces, Hamiltonians, Lagrangians."
 ---
 
 # Classical Mechanics

@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Quantum Mechanics Part 3: Examples"
+published: false
 ---
 
 # Quantum Mechanics Part 3: Examples

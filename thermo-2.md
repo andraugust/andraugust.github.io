@@ -1,5 +1,7 @@
 ---
 layout: default
+title: "Notes on Thermodynamics"
+published: false
 ---
 
 # Notes on Thermodynamics
