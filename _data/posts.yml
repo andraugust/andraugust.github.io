@@ -13,14 +13,14 @@
   date: "11/2023"
   thumb: index_icons/quantum-3.png
   alt: "Quantum Mechanics Part III thumbnail"
-  blurb: "On interacting quantum systems ‒ entanglement, tensor products and mixed states."
+  blurb: "Combining quantum systems: tensor products, entanglement, product states, and density matrices."
 
 - page: quantum-2
   title: "Quantum Mechanics Part II: Dynamics & Continuous States"
   date: "07/2023"
-  thumb: index_icons/quantum-2.png
+  thumb: index_icons/quantum-2-dark.png
   alt: "Quantum Mechanics Part II thumbnail"
-  blurb: "On quantum dynamics and continuous states."
+  blurb: "How quantum states evolve in time, and what changes when outcomes are continuous: wave functions, position and momentum, and uncertainty."
 
 - page: quantum-1
   title: "Quantum Mechanics Part I: States & Principles"
@@ -34,14 +34,14 @@
   date: "05/2022"
   thumb: index_icons/classical.png
   alt: "Classical Mechanics thumbnail"
-  blurb: "Notes on forces, Hamiltonians, Lagrangians."
+  blurb: "From Newton's laws to Lagrangians and Hamiltonians, with symmetries and conservation laws along the way."
 
 - page: cnn-texture-bias
   title: "TLDR: CNN Texture Bias"
   date: "01/2021"
   thumb: index_icons/cnn-bias.png
   alt: "CNN Texture Bias thumbnail"
-  blurb: "A summary of the paper <em>ImageNet-trained CNNs are biased toward texture; increasing shape bias increases accuracy and robustness</em> by Geirhos et al, 2019."
+  blurb: "ImageNet-trained CNNs recognize objects by texture more than shape, and nudging them toward shape makes them more accurate and robust. A summary of Geirhos et al. (2019)."
 
 - page: hiring-problem
   title: "The Hiring Problem"
@@ -62,7 +62,7 @@
   date: "11/2018"
   thumb: index_icons/ships.png
   alt: "Kaggle Ship Detection Challenge thumbnail"
-  blurb: "Detecting ships in satellite images from a Kaggle challenge."
+  blurb: "Finding ships in 190,000 satellite images for Kaggle's Airbus challenge."
 
 - page: wikilinks
   title: "The First Link Taxonomy of Wikipedia"
@@ -74,7 +74,7 @@
 - page: fmow
   title: "Satellite Image Classification"
   date: "12/2017"
-  thumb: index_icons/classification.png
+  thumb: index_icons/satellite.png
   alt: "Satellite Image Classification thumbnail"
   blurb: "Classifying objects in satellite images, from the Functional Map of the World dataset."
 

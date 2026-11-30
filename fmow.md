@@ -4,7 +4,6 @@ title: "Satellite Image Classification on the FMoW Dataset"
 description: "Classifying objects in satellite images, from the Functional Map of the World dataset."
 ---
 
-<link rel="stylesheet" type="text/css" media="all" href="quote.css" />
 
 # Satellite Image Classification on the FMoW Dataset
 

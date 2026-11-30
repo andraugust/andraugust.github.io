@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Kaggle Ship Detection Challenge"
-description: "Detecting ships in satellite images from a Kaggle challenge."
+description: "Finding ships in 190,000 satellite images for Kaggle's Airbus challenge."
 ---
 
 # Kaggle Ship Detection Challenge

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Classical Mechanics"
-description: "Notes on forces, Hamiltonians, Lagrangians."
+description: "From Newton's laws to Lagrangians and Hamiltonians, with symmetries and conservation laws along the way."
 ---
 
 # Classical Mechanics

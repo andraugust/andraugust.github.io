@@ -1,0 +1,56 @@
+// Dark syntax highlighting for Rouge (kramdown fenced code blocks).
+// Colors are based on GitHub's dark theme, tuned for the #212426 code background.
+
+.highlight { color: #e7e6e3; }
+.highlight table td { padding: 5px; }
+.highlight table pre { margin: 0; }
+
+// Comments
+.highlight .c, .highlight .ch, .highlight .cd, .highlight .cm,
+.highlight .c1, .highlight .cs, .highlight .cpf { color: #8b949e; font-style: italic; }
+.highlight .cp { color: #ff7b72; }
+
+// Keywords
+.highlight .k, .highlight .kc, .highlight .kd, .highlight .kn,
+.highlight .kp, .highlight .kr, .highlight .kv { color: #ff7b72; }
+.highlight .kt { color: #ffa657; }
+
+// Operators and punctuation
+.highlight .o, .highlight .ow { color: #ff7b72; }
+.highlight .p, .highlight .pi { color: #e7e6e3; }
+
+// Names
+.highlight .na { color: #79c0ff; }
+.highlight .nb, .highlight .bp { color: #ffa657; }
+.highlight .nc, .highlight .nn { color: #ffa657; }
+.highlight .nd { color: #d2a8ff; }
+.highlight .ne { color: #ffa657; }
+.highlight .nf, .highlight .fm { color: #d2a8ff; }
+.highlight .ni { color: #e7e6e3; }
+.highlight .nl { color: #79c0ff; }
+.highlight .no { color: #79c0ff; }
+.highlight .nt { color: #7ee787; }
+.highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi, .highlight .vm { color: #ffa657; }
+
+// Literals
+.highlight .m, .highlight .mb, .highlight .mf, .highlight .mh,
+.highlight .mi, .highlight .il, .highlight .mo, .highlight .mx { color: #79c0ff; }
+.highlight .s, .highlight .sa, .highlight .sb, .highlight .sc, .highlight .dl,
+.highlight .sd, .highlight .s2, .highlight .sh, .highlight .si, .highlight .sx,
+.highlight .s1 { color: #a5d6ff; }
+.highlight .se { color: #79c0ff; }
+.highlight .sr { color: #7ee787; }
+.highlight .ss { color: #79c0ff; }
+
+// Generic (diffs, shell output, headings)
+.highlight .gd { color: #ffa198; background-color: #490202; }
+.highlight .gi { color: #7ee787; background-color: #04260f; }
+.highlight .ge { font-style: italic; }
+.highlight .gs { font-weight: bold; }
+.highlight .gh, .highlight .gu { color: #79c0ff; font-weight: bold; }
+.highlight .gp { color: #8b949e; }
+.highlight .go { color: #8b949e; }
+.highlight .gr, .highlight .gt { color: #ffa198; }
+
+.highlight .err { color: #ffa198; }
+.highlight .w { color: #6e7681; }
