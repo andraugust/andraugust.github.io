@@ -1,7 +1,10 @@
 ---
 layout: default
 title: "Reinforcement Learning IRL"
+home_title: "Learning to Crawl: A Physical Implementation of Reinforcement Learning"
+date: 2014-12-01
 description: "An Arduino robot that learns to crawl using reinforcement learning, with a video about RL and how it's implemented in the robot."
+thumb: index_icons/rl.png
 ---
 
 # Reinforcement Learning IRL

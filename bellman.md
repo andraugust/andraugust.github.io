@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Solving Threes"
-description: "The optimal policy for the dice game Threes."
+date: 2016-03-01
+description: "The optimal policy for the dice game <em>Threes</em>."
+thumb: index_icons/threes.png
 ---
 
 # Solving Threes

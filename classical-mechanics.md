@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Classical Mechanics"
+date: 2022-05-01
 description: "From Newton's laws to Lagrangians and Hamiltonians, with symmetries and conservation laws along the way."
+thumb: index_icons/classical.png
 ---
 
 # Classical Mechanics

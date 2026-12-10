@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "TLDR: CNN Texture Bias"
+date: 2021-01-01
 description: "ImageNet-trained CNNs recognize objects by texture more than shape, and nudging them toward shape makes them more accurate and robust. A summary of Geirhos et al. (2019)."
+thumb: index_icons/cnn-bias.png
 ---
 
 # TLDR: "ImageNet-trained CNNs are biased toward texture; increasing shape bias increases accuracy and robustness", Geirhos et al, 2019

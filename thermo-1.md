@@ -1,7 +1,10 @@
 ---
 layout: default
 title: "Notes on Statistical Thermodynamics"
-description: "On the emergence of thermodynamics from microscopic motion."
+home_title: "Statistical Thermodynamics"
+date: 2024-12-01
+description: "On the emergence of macroscopic thermal properties from microscopic motion."
+thumb: index_icons/thermo-1.png
 ---
 
 # Notes on Statistical Thermodynamics

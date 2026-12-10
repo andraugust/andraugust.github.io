@@ -1,7 +1,10 @@
 ---
 layout: default
 title: "Kaggle Ship Detection Challenge"
+home_title: "Ship Detection"
+date: 2018-11-01
 description: "Finding ships in 190,000 satellite images for Kaggle's Airbus challenge."
+thumb: index_icons/ships.png
 ---
 
 # Kaggle Ship Detection Challenge

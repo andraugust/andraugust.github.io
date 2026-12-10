@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Quantum Mechanics Part I: States & Principles"
+date: 2023-06-01
 description: "On the foundations of quantum mechanics: principles, state representations, measurements."
+thumb: index_icons/quantum-1.png
 ---
 
 # Quantum Mechanics Part I: States & Principles

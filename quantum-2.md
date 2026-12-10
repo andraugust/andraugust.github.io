@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Quantum Mechanics Part II: Dynamics & Continuous States"
-description: "How quantum states evolve in time, and what changes when outcomes are continuous: wave functions, position and momentum, and uncertainty."
+date: 2023-07-01
+description: "Continuous state evolution: wave functions, position-momentum, and uncertainty."
+thumb: index_icons/quantum-2-dark.png
 ---
 
 $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\newcommand{\bk}[2]{\left<#1\middle|#2\right>}\newcommand{\bke}[3]{\left<#1\middle|#2\middle|#3\right>}$$

@@ -1,7 +1,10 @@
 ---
 layout: default
 title: "Satellite Image Classification on the FMoW Dataset"
+home_title: "Satellite Image Classification"
+date: 2017-12-01
 description: "Classifying objects in satellite images, from the Functional Map of the World dataset."
+thumb: index_icons/satellite.png
 ---
 
 

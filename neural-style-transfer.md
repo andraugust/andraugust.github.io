@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Neural Style Transfer"
-description: "What defines the style of an image? Can it be captured computationally? If so, is it possible to transfer styles from one image to another, like making a selfie appear to be painted by Van Gogh?"
+date: 2019-02-01
+description: "What defines the <em>style</em> of an image? Can it be captured computationally? If so, is it possible to transfer styles from one image to another, like making a selfie appear to be painted by Van Gogh?"
+thumb: index_icons/texture.png
 ---
 
 # Neural Style Transfer

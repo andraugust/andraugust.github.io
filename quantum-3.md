@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Quantum Mechanics Part III: Joint Systems & Entanglement"
+date: 2023-11-01
 description: "Combining quantum systems: tensor products, entanglement, product states, and density matrices."
+thumb: index_icons/quantum-3.png
 ---
 
 $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\newcommand{\bk}[2]{\left<#1\middle|#2\right>}\newcommand{\bke}[3]{\left<#1\middle|#2\middle|#3\right>}$$

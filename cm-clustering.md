@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Discovering Class-Hierarchies by Clustering Confusion Matrices"
+date: 2017-10-01
 description: "An example of finding class hierarchies by applying spectral clustering to confusion matrices."
+thumb: index_icons/clustering.png
 ---
 
 # Discovering Class-Hierarchies by Clustering Confusion Matrices

@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "Artificial Life, Neural Nets, and Genetic Algorithms"
+date: 2015-11-01
 description: "Can neural nets control Artificial Life agents? Can genetic algorithms optimize these nets? In this post I implement a genetic algorithm called Enforced Subpopulations to show that yes, yes they can."
+thumb: index_icons/neuroev.png
 ---
 
 # Artificial Life, Neural Nets, and Genetic Algorithms

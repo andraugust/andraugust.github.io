@@ -1,7 +1,10 @@
 ---
 layout: default
 title: "The First-Link Taxonomy of Wikipedia"
+home_title: "The First Link Taxonomy of Wikipedia"
+date: 2018-04-01
 description: "The first link on most Wikipedia pages goes to the next most general thing. \"Poker\" goes to \"card game\", \"card game\" goes to \"game\", etc. Where do all these first links lead? What's Wikipedia's first-link taxonomy?"
+thumb: index_icons/wiki.png
 ---
 
 # The First-Link Taxonomy of Wikipedia

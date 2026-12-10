@@ -1,7 +1,9 @@
 ---
 layout: default
 title: "The Hiring Problem"
+date: 2019-09-01
 description: "A toy problem about optimizing the trade-off between information collection and lost opportunity, in the context of recruiting."
+thumb: index_icons/hiring.png
 ---
 
 # The Hiring Problem
