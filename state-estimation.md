@@ -136,7 +136,7 @@ It's worth noting a couple eigenvalue properties here. For real matrices, comple
 * If $A$ has odd dimension, at least one of its eigenvalues is real.
 * The only way to "uncouple" a conjugate pair is for their imaginary part to be zero, otherwise their real parts have to be equal and their imaginary parts have to be opposite.
 
-**Examples**. The mass-spring-damper $m\ddot{q} + c\dot{q} + kq=0$ can be written as
+**Example**. The mass-spring-damper $m\ddot{q} + c\dot{q} + kq=0$ can be written as
 $$
 \dot x = \begin{pmatrix} 0 & 1 \\ -k/m & -c/m \end{pmatrix} x
 $$
@@ -152,7 +152,7 @@ By inspection:
 
 If the same system didn't have a spring, $k=0$, $\det A = 0$, $A$ is non-invertible, and every state having $\dot q = 0$ (zero velocity) is a fixed point.
 
-As a second example, imagine two water tanks connected at the bottom by a pipe. The pipe allows water to flow between the tanks at a rate proportional to the difference in their water levels $h_1$ and $h_2$:
+**Example**. Imagine two water tanks connected at their bottom by a pipe. The pipe allows water to flow between the tanks at a rate proportional to the difference in their water levels $h_1$ and $h_2$:
 $$
 \dot h_1 = -k(h_1 - h_2), \qquad \dot h_2 = k(h_1 - h_2)
 $$
@@ -179,7 +179,7 @@ A system is controllable when the **controllability matrix** $\mathcal{C} = \beg
 $$
 \text{rank}(\mathcal{C}) = n \implies (A,B)\text{ controllable}
 $$
-To get some intuition for where this comes from, it's convenient to look at the discrete system
+This is called the **rank test**. To get some intuition for where this comes from, it's convenient to look at the discrete system
 $$
 x_{k+1} = Ax_k + B u_k
 $$
@@ -194,20 +194,22 @@ So if $x_f - A^kx_0= \mathcal{C}_k\,\mathbf{u}$ has a solution $\mathbf{u}$ for 
 
 The question now is how many steps $k$ do we need to take? Imagine taking $k=n+1$ steps. This gives $\mathcal{C}_{n+1} = \begin{bmatrix} B & AB & \cdots & A^{n}B \end{bmatrix}$. From the Cayley–Hamilton theorem $A^n = \sum_{i=0}^{n-1}a_iA^i$ for coefficients $a_i$, so the block $A^nB$ can be written as a linear combination of lower-power blocks up to $A^{n-1}B$. If we take another step to $k=n+2$ there will be a block $A^{n+1}B$ which can also be written as a linear combination up to $A^{n-1}B$. By induction, this is true for $k>n$, meaning no new linearly independent columns are added to $\mathcal{C}_k$ after $k=n$, thus $\rank(\mathcal{C}_{k>n}) = \rank(\mathcal{C}_{n})$ and the maximum number of steps needed is $n$.
 
+The continuous case has a more involved derivation that I'm going to exclude for the sake of keeping these notes reasonably short, but at a high level the approach is similar to the discrete case and the result is the same.
+
 **Example.** Consider the position-velocity system $p_{k+1} = p_k + v_k$, $v_{k+1} = v_k +u_k$. In matrix form,
 $$
 x_{k+1} = \underbrace{\begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}}_{A} x_k + \underbrace{\begin{bmatrix} 0 \\ 1 \end{bmatrix}}_{B} u_k,
 \qquad x_k = \begin{bmatrix} p_k \\ v_k \end{bmatrix}
 $$
-The controllability matrix is
+The $\mathcal{C}$ matrix is
 $$
-\mathcal{C}_{2} = \begin{bmatrix} B & AB \end{bmatrix} = \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}
+\begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}
 $$
-which is full rank, so the system is controllable.
-
-
-
-The continuous case has a more involved derivation so I'm going to exclude it for the sake of keeping these notes reasonably short, but at a high level the approach is similar to the discrete case.
+which is full rank, so the system is controllable. If the control acts on position instead, i.e., $B=[1\ \ 0]^T$, then the system is uncontrollable because velocity only reaches its initial condition. The $\mathcal{C}$ matrix is
+$$
+\begin{bmatrix} 1 & 1 \\ 0 & 0 \end{bmatrix}
+$$
+which is not full-rank.
 
 
 

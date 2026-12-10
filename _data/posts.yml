@@ -20,7 +20,7 @@
   date: "07/2023"
   thumb: index_icons/quantum-2-dark.png
   alt: "Quantum Mechanics Part II thumbnail"
-  blurb: "How quantum states evolve in time, and what changes when outcomes are continuous: wave functions, position and momentum, and uncertainty."
+  blurb: "Continuous state evolution: wave functions, position-momentum, and uncertainty."
 
 - page: quantum-1
   title: "Quantum Mechanics Part I: States & Principles"
