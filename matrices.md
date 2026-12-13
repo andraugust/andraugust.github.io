@@ -67,7 +67,7 @@ where $$\mathbf{a}_i$$ are the columns of $$A$$. If some $$\mathbf{a}_i$$ can be
 
 ## Inversion
 
-Before talking about matrix inversion, I want to talk about inversion in general and its relationship to different types of function maps. It'll make the application to matrices much easier.
+Before talking about matrix inversion, I want to talk about inversion in general and its relationship to different types of functions; it'll make the application to matrices much easier.
 
 There are three types of functions: *injective*, *surjective* and *bijective*, distinguished by how they map inputs to outputs, as shown below.
 
