@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Linear Control Systems"
+title: "Control Part I: Linear Systems"
 published: false
 ---
 
-# Linear Control Systems
+# Control Part I: Linear Systems
 
 ## Introduction
 
@@ -205,13 +205,15 @@ The $\mathcal{C}$ matrix is
 $$
 \begin{bmatrix} 0 & 1 \\ 1 & 1 \end{bmatrix}
 $$
-which is full rank, so the system is controllable. If the control acts on position instead, i.e., $B=[1\ \ 0]^T$, then the system is uncontrollable because velocity only reaches its initial condition. The $\mathcal{C}$ matrix is
+which is full rank, so the system is controllable. If the control acts on position instead of velocity, $B=[1\ \ 0]^T$ and the system becomes uncontrollable because velocity only reaches its initial condition. The $\mathcal{C}$ matrix is
 $$
 \begin{bmatrix} 1 & 1 \\ 0 & 0 \end{bmatrix}
 $$
 which is not full-rank.
 
+### Observability
 
+Observability asks if $x$ can be uniquely determined from a history of $y$ and $u$. This question comes up because we can imagine cases where the state isn't fully observable, perhaps due to a property of $C$ which causes it to hide information. 
 
 
 
