@@ -23,7 +23,7 @@ $$
 $$
 
 
-contains two linearly independent vectors - the first and second (the third equals twice the second minus the first) - so its rank is $$2$$. I'm not mentioning whether those vectors are columns or rows because _it doesn't matter_: row rank equals column rank. For matrices of shape $$m \times n$$, this implies that rank can't be more than the smaller dimension: $$\rank(A) \le \min(m,n)$$.
+contains two linearly independent vectors - the first and second (the third equals twice the second minus the first) - so its rank is $$2$$. I'm not mentioning whether those vectors are columns or rows because _it doesn't matter_: row rank equals column rank. For matrices of shape $$m \times n$$, this implies that rank can't be more than the smaller dimension: $$\operatorname{rank}(A) \le \min(m,n)$$.
 
 Geometrically, rank tells you the dimension of $$A$$'s image. For example, the $$3 \times3$$ matrix above maps vectors from $$\mathbb{R}^3$$ to $$\mathbb{R}^3$$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
 
@@ -31,7 +31,7 @@ When a matrix is less than full rank, we can actually figure out which points in
 
 
 $$
-\dim (\operatorname{null}(A)) = n -\rank(A)
+\dim (\operatorname{null}(A)) = n -\operatorname{rank}(A)
 $$
 
 
