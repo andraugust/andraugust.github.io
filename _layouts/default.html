@@ -2,9 +2,19 @@
 <html lang="{{ site.lang | default: "en-US" }}">
 
   <head>
-    <script type="text/javascript" async
-      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML">
+    <script>
+      window.MathJax = {
+        output: {
+          font: 'mathjax-stix2',      // STIX Two Math, to match the STIX Two Text body font
+          displayOverflow: 'scroll',  // long display equations scroll instead of widening the page
+          linebreaks: { inline: false } // keep each inline expression on one line, as MathJax 2 did
+        }
+      };
     </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-mml-chtml.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
     <meta charset='utf-8'>
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,maximum-scale=2">

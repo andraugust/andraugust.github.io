@@ -91,7 +91,7 @@
    --------------------------------------------------------------------------- */
 
 /* Long display equations scroll on their own instead of widening the page. */
-.MJXc-display {
+mjx-container[display="true"] {
   overflow-x: auto;
   overflow-y: hidden;
 }
