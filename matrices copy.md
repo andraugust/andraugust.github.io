@@ -1,0 +1,144 @@
+---
+layout: default
+title: "The Matrices"
+home_title: "The Matrices"
+date: 2026-11-01
+description: "A living collection of matrix properties, because matrices are everywhere and it's nice having a look under the hood."
+thumb: index_icons/matrix.png
+publish: true
+---
+
+# The Matrices
+
+<center><img src="matrix/banner.png"></center>
+<br />
+
+## Rank
+
+The rank of a matrix is the number of linearly independent vectors it contains. For example,
+
+
+$$
+\begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}
+$$
+
+
+contains two linearly independent vectors - the first and second (the third equals twice the second minus the first) - so its rank is $2$. I'm not mentioning whether those vectors are columns or rows because _it doesn't matter_: row rank equals column rank. For matrices of shape $m \times n$, this implies that rank can't be more than the smaller dimension: $\rank(A) \le \min(m,n)$.
+
+Geometrically, rank tells you the dimension of $A$'s image. For example, the $3 \times3$ matrix above maps vectors from $\mathbb{R}^3$ to $\mathbb{R}^3$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
+
+When a matrix is less than full rank, we can actually figure out which points in the domain share an image. Pick an arbitrary $x_0$ and let $y_0 = Ax_0$. We want to find all points mapping to that same $y_0$. We'll do this by taking advantage of $A$'s null space. How do we know that it has one? By the rank-nullity theorem, 
+
+
+$$
+\dim (\operatorname{null}(A)) = n -\rank(A)
+$$
+
+
+For the example, the matrix above has null dimension 1, so its null space is non-trivial. For such non-trivial cases, adding $z \in \operatorname{null}(A)$ to $x_0$ doesn't change the output: 
+
+
+$$
+A(x_0+z) = Ax_0 + 0 = y_0
+$$
+
+
+Each $x_0+z$ shares an image. It's like $z$ is invisible to $A$, so $z$'s "portion" of the domain is ignored and the corresponding part of the codomain is left empy.
+
+For example, the null space of the matrix above is on the line $t\ (1\ -2\ 1)^\top$, for $t \in\mathbb{R}$. So each point
+
+
+$$
+x_0 + t \begin{pmatrix} 1 \\ -2 \\ 1 \end{pmatrix}
+$$
+
+
+maps to the same place as $x_0$.
+
+Intuitively, this spatial compression happens because $Ax$ is a linear combination of the matrix columns weighted by the components of $x$:
+
+
+$$
+y = \sum_{i=1}^n \mathbf{a}_ix_i
+$$
+
+
+where $\mathbf{a}_i$ are the columns of $A$. If some $\mathbf{a}_i$ can be written in terms of the others, those redundant $\mathbf{a}_i$ don't add new dimensions to the image.
+
+## Inversion
+
+Before talking about matrix inverses, I want to talk about inverses in general and their relationship to different types of function maps. It'll make the application to matrices much easier.
+
+There are three types of functions: *injective*, *surjective* and *bijective*, distinguished by how they map inputs to outputs, as shown below.
+
+<center><img src="matrix/function_types.png" width="90%"></center>
+
+Functions have the concept of a **left inverse** and a **right inverse**. Left inverses recover inputs from outputs and right inverses recover outputs from inputs. The reason they're called "left" and "right"  has to do with where the inverting function $g$ appears in the composition. Left looks like $g(f(x))=x$ and right looks like $f(g(y))=y$.
+
+* **Injectives Only Have Left Inverses**. The left inverse exists because each $f(x)$ came from exactly one $x$, so $g$ can send it back: $g(f(x))=x$. The right inverse, however, doesn't exist because some $y$ have no preimage under $f$, so those points can't be recovered, i.e. $f(g(y)) \ne y$. Note that the left inverse here *isn't unique* because $g$ can map the missed $y$ wherever it wants. As long as $g$ sends each $f(x)$ back to $x$ it's still considered a valid inverse. The example in the image has three left inverses (1 missed $y$ times 3 points of $x$).
+* **Surjectives Only Have Right Inverses**. The right inverse exists because every $y$ has at least one preimage, so $f(g(y))$ recovers $y$. The left inverse doesn't exist because $f$ can have collisions, so after mapping $x$ to $f(x)$, $g$ has no way of knowing which $x$ to map back to. Note again that these right inverses *aren't unique*. The collisions mean you have to pick a unique $g$ for each path back to $x$. The example in the image has two right inverses.
+* **Bijectives Have Left and Right**. Bijective functions have no collisions or missed outputs, so they can recover $x$ from $f(x)$ and $y$ from $g(y)$.
+
+Now apply this to matrices. 
+
+Start with tall matrices (m > n). These are injective, they map $n$-dimensional points to an $n$-dimensional plane in $m$-dimensional space (spanned by $A$'s columns). Off that plane, there's no a-priori "correct" place to return points to, which is why the left inverse isn't unique. To make it unique we have to define a constraint. The canonical constraint is the "minimum norm" inverse, which projects off-plane points to the nearest on-plane point so they can be mapped back as usual.
+
+Take an off-plane point $b$ and an on-plane point $Ax$. To derive the inverse, the critical observation is that the vector between $b$ and the nearest $Ax$ is perpendicular to the plane, and the plane is spanned by $A$'s columns, so
+
+
+$$
+\begin{align}
+&A^\top(b - Ax) = 0 \\
+&\implies A^\top A\,x = A^\top \,b \\
+&\implies x = (A^\top A)^{-1} A^\top \,b
+&\end{align}
+$$
+
+
+Therefore the left inverse is $L = (A^\top A)^{-1} A^\top$. This one is called the Moore-Penrose pseudoinverse, denoted $A^+$.
+
+For wide matrices (m < n) the approach is similar, but the role of the domain and co-domain are swapped. The results are summed up in the table below.
+
+| Shape          | Type       | Inverse                      |
+| -------------- | ---------- | ---------------------------- |
+| Tall (m > n)   | injective  | $L = (A^\top A)^{-1} A^\top$ |
+| Wide (m < n)   | surjective | $R = A^\top (AA^\top)^{-1}$  |
+| Square (m = n) | bijective  | $L = R = A^{-1}$             |
+
+Note that square matrices have $L=R$ because
+
+
+$$
+L = LI = L(AR) = (LA)R=R
+$$
+
+
+These results apply to full rank matrices. If a matrix isn't full rank, it can still have a pseudoinverse. For example,
+
+
+$$
+A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}
+$$
+
+
+isn't full rank. It's pseudoinverse is
+
+
+$$
+A^+ = \frac{1}{36}\begin{pmatrix} -23 & -6 & 11 \\ -2 & 0 & 2 \\ 19 & 6 & -7 \end{pmatrix}
+$$
+
+
+The product looks nothing like the identity
+
+
+$$
+A^+A = \frac{1}{6}\begin{pmatrix} 5 & 2 & -1 \\ 2 & 2 & 2 \\ -1 & 2 & 5 \end{pmatrix} \neq I
+$$
+
+
+## Diagonalization
+
+
+
+{% include disqus.html %}
