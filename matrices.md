@@ -27,7 +27,7 @@ contains two linearly independent vectors - the first and second (the third equa
 
 Geometrically, rank tells you the dimension of $$A$$'s image. For example, the $$3 \times3$$ matrix above maps vectors from $$\mathbb{R}^3$$ to $$\mathbb{R}^3$$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
 
-When a matrix is less than full rank, we can actually figure out which points in the domain share an image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points mapping to that same $$y_0$$. We'll do this by taking advantage of $$A$$'s null space. How do we know that it has one? By the rank-nullity theorem, 
+When a matrix is less than full rank, we can actually figure out which points in the domain collapse to the same image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points mapping to that same $$y_0$$. We'll do this by taking advantage of $$A$$'s null space. How do we know that it has one? By the rank-nullity theorem, 
 
 
 $$
@@ -63,7 +63,7 @@ y = \sum_{i=1}^n \mathbf{a}_ix_i
 $$
 
 
-where $$\mathbf{a}_i$$ are the columns of $$A$$. If some $$\mathbf{a}_i$$ can be written in terms of the others, those redundant $$\mathbf{a}_i$$ don't add new dimensions to the image.
+where $$\mathbf{a}_i$$ are the columns of $$A$$. If some $$\mathbf{a}_i$$ can be written in terms of the others, those redundant $$\mathbf{a}_i$$ add no new dimensions to the image.
 
 ## Inversion
 
@@ -101,9 +101,9 @@ For wide matrices (m < n) the derivation is similar, but the role of the domain 
 
 | Shape          | Type       | Inverse                      |
 | -------------- | ---------- | ---------------------------- |
-| Tall (m > n)   | injective  | $$L = (A^\top A)^{-1} A^\top$$ |
-| Wide (m < n)   | surjective | $$R = A^\top (AA^\top)^{-1}$$  |
-| Square (m = n) | bijective  | $$L = R = A^{-1}$$             |
+| Tall (m > n)   | Injective | $$L = (A^\top A)^{-1} A^\top$$ |
+| Wide (m < n)   | Surjective | $$R = A^\top (AA^\top)^{-1}$$  |
+| Square (m = n) | Bijective | $$L = R = A^{-1}$$             |
 
 Note that square matrices have $$L=R$$ because
 
@@ -113,7 +113,7 @@ L = LI = L(AR) = (LA)R=R.
 $$
 
 
-These results apply to *full rank* matrices. If a matrix isn't full rank, it can still have a pseudoinverse. For example,
+These results apply to *full rank* matrices. If a matrix isn't full rank it can still have a pseudoinverse. For example,
 
 
 $$
@@ -143,16 +143,11 @@ Now consider a point that *does* have a component in $$\operatorname{null}(A)$$,
 
 
 $$
-A \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 1 \\ 4 \\ 7 \end{pmatrix}
+A^+ A \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix} \ne \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}
 $$
 
 
-$$
-A^{+} \begin{pmatrix} 1 \\ 4 \\ 7 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix} \ne \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}
-$$
-
-
-This point isn't recovered, as expected. Instead we get it back with its projection onto $$v$$ *removed*:
+The original point isn't recovered, as expected. Instead, we get it back with its projection onto $$v$$ *removed*:
 
 
 $$
