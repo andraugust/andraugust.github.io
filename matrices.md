@@ -27,7 +27,15 @@ contains two linearly independent vectors - the first and second (the third equa
 
 Geometrically, rank tells you the dimension of $$A$$'s image. For example, the $$3 \times3$$ matrix above maps vectors from $$\mathbb{R}^3$$ to $$\mathbb{R}^3$$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
 
-When a matrix is less than full rank, we can actually figure out which points in the domain collapse to the same image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points mapping to that same $$y_0$$. We'll do this by taking advantage of $$A$$'s null space. How do we know that it has one? By the rank-nullity theorem, 
+When a matrix is less than full rank we can actually figure out which points in the domain collapse to the same image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points that map to $$y_0$$. We'll do this by taking advantage of $$A$$'s null space, which is defined as
+
+
+$$
+\operatorname{null}(A) = \{z : A(x+z) = Ax\}.
+$$
+
+
+In other words, adding null points doesn't do anything to the output. Clearly $$0$$ is always a null point, and if it's the only point the null space is *trivial*. But what we really care about are *non-tivial* null spaces, so how do we determine if that's the case? By the rank-nullity theorem, 
 
 
 $$
@@ -35,15 +43,7 @@ $$
 $$
 
 
-For example, the matrix above has null dimension 1, so it's non-trivial, and for non-trivial cases adding $$z \in \operatorname{null}(A)$$ to $$x_0$$ doesn't change the output: 
-
-
-$$
-A(x_0+z) = Ax_0 + 0 = y_0
-$$
-
-
-Each $$x_0+z$$ shares an image. It's like $$z$$ is invisible to $$A$$ so $$z$$'s "portion" of the domain gets ignored and the corresponding part of the codomain is left empy.
+For example, the matrix above has null dimension 1, so it's non-trivial and each point on that dimension is invisible to $$A$$, so $$z$$'s "portion" of the domain gets ignored and the corresponding part of the codomain is left empy.
 
 The null space of the matrix above is on the line $$t\ (1\ -2\ 1)^\top$$, for $$t \in\mathbb{R}$$. So each point
 
@@ -121,7 +121,7 @@ A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}
 $$
 
 
-isn't full rank but its pseudoinverse is
+isn't full rank but it has the pseudoinverse
 
 
 $$
@@ -155,7 +155,7 @@ x - \frac{x^\top v}{v^\top v}\,v = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{
 $$
 
 
-So $$A^+$$ does the best it can to recover $$x$$ despite $$A$$ throwing some of its information away.
+So $$A^+$$ does the best it can to recover $$x$$ despite $$A$$ throwing information away.
 
 
 
