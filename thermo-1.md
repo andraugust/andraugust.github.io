@@ -120,6 +120,7 @@ $$
 U = U_1 + U_2
 $$
 
+
 To figure out what $$U_1$$ and $$U_2$$ are at equilibrium, we need to introduce the concept of a _microstate_. A microstate is simply the gas's configuration. If the gas is modeled classically, its microstate is a point in phase space $$(\mathbf{x}_1, \mathbf{p}_1, \mathbf{x}_2, \mathbf{p}_2..., \mathbf{x}_N, \mathbf{p}_N)$$, where $$i=1 \ldots N$$ indexes particles. If the gas is modeled quantum mechanically, its microstate is a vector in Hilbert space $$\Psi(\mathbf{x}_1, \mathbf{x}_2, ... \mathbf{x}_N)$$ satisfying whatever Hamiltonian happens to govern the dynamics.
 
 With the concept of a microstate in hand, we can now write down the fundamental assumptions of statistical mechanics:
@@ -300,6 +301,7 @@ Earlier I claimed that the joint multiplicity of two systems is sharply peaked a
 
 To simplify, assume that the two interacting gases have the same population and volume, so the joint multiplicity is
 
+
 $$
 \Omega(u) = f(N)^2V^{2N}(u\ (U-u))^{3N/2}
 $$
@@ -420,9 +422,11 @@ $$
 u(n_x, n_y, n_z) = n_x^2 + n_y^2 + n_z^2
 $$
 
+
 where each $$n$$ is a positive integer starting at $$1$$ and the energy units are $$h^2/8mV^{2/3}$$. Degeneracy comes from the fact that different integer combinations can produce the same energy. For example, $$u(2, 1, 1) = u(1,2,1) = u(1,1,2) = 6$$, so $$\Omega(6)=3$$. Similarly $$\Omega(7)=0$$, $$\Omega(12) = 1$$, etc. 
 
 The quantum multiplicity is not smooth like the classical one, but the difference between consecutive energy levels is only about one energy unit (sometimes two or three, depending on the level), so if 
+
 
 $$
 kT \gg \frac{h^2}{8 m V^{2/3}}

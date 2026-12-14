@@ -42,7 +42,11 @@ __Exploring State-Action Space__  Exploring state-action space requires us to vi
 __Updating Q__
 $$Q$$ is updated according to the following equation:
 
-$$Q(s,a) \leftarrow Q(s,a) + \alpha (r + \gamma \max_{a}Q(s',a) - Q(s,a))$$
+
+$$
+Q(s,a) \leftarrow Q(s,a) + \alpha (r + \gamma \max_{a}Q(s',a) - Q(s,a))
+$$
+
 
 $$s$$ is the agent's current state, $$a$$ is the action it performs, $$r$$ is the instantaneous reward, $$s'$$ is the state the agent finds itself in after the action is performed, and $$\gamma$$ and $$\alpha$$ are parameters.
 

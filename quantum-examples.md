@@ -19,9 +19,11 @@ $$
 \mathbf{H} = \frac{\mathbf{P}^2}{2m} = -\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}
 $$
 
+
 Note that mass is treated like a fixed parameter instead of an operator like position or momentum. The reason is that mass doesn't have measurement uncertainty associated with it, it behaves like charge in the sense that it's intrinsic to the particle and independent of measurement.
 
 Plugging $$\mathbf{H}$$ into the GSE yields
+
 
 $$
 i\hbar\frac{\partial \psi(x,t)}{\partial t} = -\frac{\hbar^2}{2m} \frac{\partial^2 \psi(x,t)}{\partial x^2}
@@ -31,10 +33,15 @@ $$
 This has the form of a diffusion equation but with a complex coefficient, which we'll see gives rise to wave-like solutions that spread out over time.
 
 The PDE is solved using separation of variables, where the solution is assumed to have the form 
+
+
 $$
 \psi(x,t) = X(x)T(t)
 $$
+
+
 Plugging this into the PDE and separating $$t$$ from $$x$$ yields two ODEs, one for each variable, along with a separation constant. The separation constant turns out to be $$E$$, and the resulting ODE solutions, when multiplied together produces the overall solution, which can be written several ways:
+
 
 $$
 \begin{align*}
@@ -84,6 +91,7 @@ E_n &= \frac{h^2}{8mL^2}n^2
 \end{align*}
 $$
 
+
 where $$n\in \{1,2,...\}$$.
 
 The first few wavefunctions at $$t=0$$ are shown below on the left with their probability densities on the right. Interestingly, the boundary conditions force solutions to be countable and have discrete energy levels.
@@ -105,9 +113,11 @@ $$
 \sum_n a_n^*(0)a_n(0) = 1
 $$
 
+
 Because the $$\psi_n$$ are an orthogonal set of functions, they can be summed to create an arbitrary wavefunction (up to the boundary conditions) within the well. 
 
 __Stationary states.__ Eigenfunctions are sometimes called _stationary states_. "Stationary" because their PDFs are time-independent. For example, if $$\psi_E(x)$$ is an eigenfunction of $$\mathbf{H}$$, the wavefunction at time $$t$$ is
+
 
 $$
 \psi_E(x)e^{-iEt/\hbar}
@@ -129,6 +139,7 @@ $$
 \left| a\psi_1 \right|^2 + \left| b\psi_2 \right|^2 + a^*b\psi_1^*\psi_2\cos((\omega_1-\omega_2)t) + ab^*\psi_1\psi_2^*\sin((\omega_1-\omega_2)t)
 $$
 
+
 which depends on time. But keep in mind that if the energy of the system is measured it returns just one of the eigenvalues $$E_1$$ or $$E_2$$ (corresponding to $$\omega_1$$ and $$\omega_2$$) and the wavefunction collapses to the corresponding stationary state.
 
 __The Gaussian Wavepacket.__  The _Gaussian wavepacket_ is a common wavefunction used to model unbound free particles. The wavefunction has Gaussian shape so its density is Normally distributed, which makes it ideal for modeling localized particles.
@@ -136,18 +147,32 @@ __The Gaussian Wavepacket.__  The _Gaussian wavepacket_ is a common wavefunction
 It may seem like Gaussian wavepackets aren't realizable because unbound wavefunctions don't normalize, and that's true---if an unbound free particle has a single definite energy then the wavefunction doesn't normalize. However, linear combinations of wavefunctions weighted properly over many different energies _can_ normalize, and this is how unbound free particles are constructed mathematically.
 
 So how does this work? Consider the general solution of the SE derived earlier for discrete vectors:
+
+
 $$
 \ket{\Psi(t)} = \sum_i \bk{E_i}{\Psi(0)} \ket{E_i} e^{-i E_i t/\hbar}
 $$
+
+
 The continuous version is
+
+
 $$
 \psi(x,t) = \int \left( \int \psi_E^*(x) \psi(x,0) \,dx \right) \psi_E(x) e^{-iEt/\hbar} \, dp
 $$
+
+
 Where $$\psi(x,0)$$ is an intial condition and the integrals run from $$-\infty$$ to $$+\infty$$. Normally we have
+
+
 $$
 \psi_E(x) = Ae^{ik x } + Be^{-ik x}
 $$
+
+
 but because the integral covers negative and positive values of $$x$$ we can just focus on one of the terms without loss of generality. We'll focus on the first term. The result is
+
+
 $$
 \begin{align*}
 \psi(x,t) &= \int \left( \int e^{-ipx/\hbar} \psi(x,0) \,dx \right) e^{-iEt/\hbar} e^{ipx/\hbar} \, dp \\
@@ -155,9 +180,12 @@ $$
 &=\int \bar\psi(k,0)e^{i(kx-\omega t)}dk
 \end{align*}
 $$
+
+
 So the general solution is a sum of planewaves weighted by the "amount" of each wave present in the initial condition. Because each planewave moves at a different speed—its _phase speed_—the initial waveform spreads out over time.
 
 To make a Gaussian wavepacket, consider the following initial condition in momentum-space:
+
 
 $$
 \bar\psi(p,0) = \frac{1}{(2\pi \sigma_p^2)^{1/4}} \exp (-\frac{(p-p_0)^2}{4\sigma_p^2})
@@ -170,6 +198,7 @@ When squared this wavepacket is Gaussian centered at $$p_0$$ with spread $$\sigm
 $$
 \psi(x,0) = \left( \frac{4 \sigma_p^2 \hbar^2}{2\pi} \right)^{1/4} \exp(-\sigma_p^2 x^2 /\hbar^2) \exp(ip_0x/\hbar)
 $$
+
 
 Which is a Gaussian multiplied by a wave factor. By inspection, the position space uncertainty is related to the momentum space uncertainty by $$\sigma_x \sigma_p = \hbar/2$$, which is exactly the lower limit of the Heisenberg uncertainty relation. 
 
@@ -223,6 +252,7 @@ $$
 i\frac{\partial \psi}{\partial t} = -\frac{\hbar}{2m} \frac{\partial^2 \psi}{\partial x^2} + \frac{m \omega^2}{2\hbar}x^2\psi
 $$
 
+
 As usual, the approach is to find the energy eigenfunctions, then multiply them by the time-dependent factor $$\exp(-iE_it/\hbar)$$ and sum the eigenfunctions to make a general solution.
 
 
@@ -275,28 +305,43 @@ There are a few interesting things to notice…
 ## 5. The Spherical Equation
 
 When it's natural to describe a quantum system in terms of sperical coordinates we can use $$r,\theta,\phi$$ instead of $$x,y,z$$. For spherical coordinates the physics convention is
+
+
 $$
 0\le r < \infty \\
 0 \le \theta \le \pi \\
 0 \le \phi \le 2\pi
 $$
 
+
 The spherical TISE is
+
+
 $$
 \left(-\frac{\hbar^2}{2m}\nabla^2 + V(r)\right)\psi(r,\theta,\phi) = E\psi(r,\theta,\phi)
 $$
+
+
 where $$V$$ is assumed to depend only on $$r$$. Note that we don't need to re-consider the temporal component of the SE when changing coordinates. The reason is that the temporal factor is $$\exp(-iE_i t/\hbar)$$, regardless of which spatial coordinates we use. So the time-dependent part is already solved, we just need to solve the spatial part and multiply it by this time factor to get the final wavefunction.
 
 The next step is transforming $$\nabla^2$$ into spherical coordinates. The result is
+
+
 $$
 -\frac{\hbar^2}{2m}\frac{1}{r^2}\left[ \partial_r(r^2\,\partial_r\psi) + \frac{1}{\sin\theta} \, \partial_\theta(\sin\theta\,\partial_\theta\psi) +\frac{1}{\sin^2\theta}\,\partial_\phi^2\psi \right] + V(r)\psi = E\psi
 $$
+
+
 To solve this PDE we can use separation of variables, where we assume $$\psi(r,\theta,\phi)=R(r)\Theta(\theta)\Phi(\phi)$$. This leads to three ODEs, one for each coordinate:
+
+
 $$
 \Phi''=m^2\Phi \\
 k\sin^2\theta-\frac{\sin^2\theta}{\Theta}(\Theta''+\cos\theta\sin\theta\,\Theta')=m^2 \\
 \frac{2rR'+r^2R''}{R} +\frac{2m}{\hbar^2}r^2(E-V(r))=k
 $$
+
+
 Here, $$m$$ and $$k$$ are constants arising from the variable separation ($$m$$ is squared for convenience, the alternative is to not square $$m$$ and instead write a square-root everywhere it appears, but square-roots are annoying to draw and look at and I think there's pretty good consensus on that!). 
 
 The solution for $$\Phi$$ is sinusoidal, and because it's periodic $$m$$ is forced to be an integer. 
@@ -306,13 +351,21 @@ The solution for $$\Theta$$ is more involved. I'll just say that it only converg
 Multiplied together, the angular functions are the so-called spherical harmonics $$Y_l^m(\theta,\phi)=\Theta(\theta)\Phi(\phi)$$, where $$l$$ and $$m$$ are quantum numbers. When building a solution, $$l$$ is generally chosen before $$m$$ because the allowed values of $$m$$ depend on which $$l$$ is chosen. Spherical harmonics generally arise when the Laplacian is solved in polar coordinates, but they don't encode any real physics (other than perhaps angular periodicity). Everything physical---mass, energy, Plank's constant---is in the $$R$$ equation. So regardless of the potential we're working with we can focus on solving the $$R$$ ODE and then multiply the solution by $$Y$$ to get the overall (spatial) solution.
 
 The $$R$$ ODE is simplified by changing variables $$u(r)=rR$$. The result is
+
+
 $$
 \left[-\frac{\hbar^2}{2m}\frac{d}{dr} + \frac{\hbar^2l(l+1)}{2m}\frac{1}{r^2} + V(r) \right]u(r) = Eu(r)
 $$
+
+
 If we interpret the effective potential as
+
+
 $$
 V_{\textnormal{eff}} = \frac{\hbar^2l(l+1)}{2m}\frac{1}{r^2} + V(r)
 $$
+
+
 then the radial equation looks like the Cartesian SE, but with an extra term for angular momentum. Keep in mind that $$u$$ must be zero as $$r \rarr 0$$, and $$u$$ needs to be divided by $$r$$ before being interpereted physically.
 
 

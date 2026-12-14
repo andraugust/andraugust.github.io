@@ -21,7 +21,11 @@ To predict document classes, we'll use a multinomial naive Bayes model applied t
 
 The multinomial assumption comes into play when we substitute $$\prod_i \theta_{i \vert c}^{n_{i}}$$ for $$P(d \vert c)$$, producing the classification function
 
-$$c(d)=\arg\max_{c} \sum_i d_{i} \log \theta_{i \vert c}$$
+
+$$
+c(d)=\arg\max_{c} \sum_i d_{i} \log \theta_{i \vert c}
+$$
+
 
 $$d_i$$ is the number of times word $$i$$ appears in test document $$d$$ and the $$\theta$$s are probability parameters determined by the words in the training corpus.
 
@@ -29,14 +33,21 @@ Probability parameters are usually set equal to the corresponding word-frequenci
 
 The tf-idf features are easily computed using scikit-learn's `TfidfTransformer` class.  This class takes a sparse-matrix of word-counts as input and returns a tf-idf matrix as output, with row $$d$$ column $$i$$ given by
 
-$$\text{tf-idf}(d,i) = d_i \log\frac{\vert D \vert}{\sum_{d'}{[d'_i > 0]}}$$
+
+$$
+\text{tf-idf}(d,i) = d_i \log\frac{\vert D \vert}{\sum_{d'}{[d'_i > 0]}}
+$$
+
 
 The denominator of the log counts the number of times word $$i$$ appears in other documents.  These features can be normalized in various ways.  The default normalization in scikit-learn is L2, so each row of the tf-idf matrix is divided by it's euclidean norm.
 
 The final step is to convert tf-idf values into $$\theta$$s.  This is accomplished by normalizing the tf-idf values with respect to class:
 
-$$\theta_{i|c}=\frac{\sum_{d \in c}{\text{tf-idf}(d,i)}}{\sum_{d \in c,i}\text{tf-idf}(d,i)}
+
 $$
+\theta_{i|c}=\frac{\sum_{d \in c}{\text{tf-idf}(d,i)}}{\sum_{d \in c,i}\text{tf-idf}(d,i)}
+$$
+
 
 Now that the features have been transformed and the parameters have been computed, we run the MNB classifier on the 20 Newsgroups dataset and get the following confusion matrix:
 

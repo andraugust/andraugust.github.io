@@ -32,13 +32,16 @@ $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\new
 
 Dynamics for vectors, including those in Hilbert space, can generically be modeled as
 
+
 $$
 \ket{\Psi(t_2)}=\mathbf{U}(t_2,t_1) \ket{\Psi(t_1)}
 $$
 
+
 where $$\mathbf{U}$$ is a "time evolution operator" that maps states from one time to another. Usually we set $$t_1=0$$ and $$t_2=t$$ and simply write $$\mathbf{U}(t,0) \rightarrow \mathbf{U}(t)$$. 
 
 At this point $$\mathbf{U}$$ could be anything, but we require one thing of it: that it conserve inner products. Susskind calls this "conservation of information." It implies that for arbitrary $$t$$, $$\bk{\Psi(t)}{\Phi(t)} = \bk{\Psi(0)}{\Phi(0)}$$, or
+
 
 $$
 \bra{\Psi(0)}\mathbf{U}(t)^{\dagger}\mathbf{U}(t)\ket{\Phi(0)} = \bk{\Psi(0)}{\Phi(0)}
@@ -48,6 +51,7 @@ $$
 So $$\mathbf{U}^{\dagger}\mathbf{U} = I$$ and therefore $$\mathbf{U}$$ is unitary. A corollary to this is that the magnitude of state vectors is conserved over time.
 
 These results are for finite evolutions. What about infinitesimal ones? To leading order in a small time interval $$\epsilon$$, the linear approximation of $$\mathbf{U}$$ is
+
 
 $$
 \mathbf{U}(\epsilon) = I - \frac{i}{\hbar}\epsilon \mathbf{H}
@@ -114,6 +118,7 @@ In QM, expected values don't change because the measurable outcomes change—tho
 
 Solving the GSE is easiest in the energy basis where $$\mathbf{H}$$ is diagonal and an arbitrary state vector can be written as
 
+
 $$
 \ket{\Psi(t)} = \sum_i a_i(t) \ket{E_i}
 $$
@@ -147,6 +152,7 @@ $$
 \ket{\Psi(t)} = \sum_i \bk{E_i}{\Psi(0)} e^{-iE_it/\hbar} \ket{E_i}
 $$
 
+
 ## Continuous States
 
 ### Making the Transition
@@ -158,6 +164,7 @@ The answer is that they're modeled in the same way as discrete states: by the pr
 ### Wave Functions
 
 In terms of notation, a continuous state is associated with a _wave function_ $$\psi(x)$$ which takes a complex input and returns a complex output. Wave functions are defined with respect to a basis just as discrete vectors are, and their values can change from one basis to another, just as discrete vectors can. The bra-ket notation is useful for wave-functions like it is for discrete vectors. The discrete representation
+
 
 $$
 \ket{A} = \sum_i a_i \ket{i}
@@ -179,11 +186,14 @@ $$
 \psi(x) = \bk{x}{\Psi}
 $$
 
+
 The probability of measuring a continuous eigenvalue is analogous to the discrete case—it's $$\psi^*(x)\psi(x)$$, the probability _density_ for the random variable $$x$$. Because this is a density, the probability of measuring any single value is zero; we should instead talk about the probability of measuring a value in a small region $$dx$$ around $$x$$, which is $$\lvert\psi(x)\rvert^2\,dx$$.
 
 ### Continuous Operators
 
 Operators on continuous vectors are similar to operators on discrete vectors: they're linear and Hermitian. To verify linearity you check that they distribute over the sum of functions with constants factoring out. In other words,
+
+
 $$
 \mathbf{L}(a\psi(x)+b\phi(x)) = a\mathbf{L}\psi(x) + b\mathbf{L}\phi(x)
 $$
@@ -225,6 +235,7 @@ Therefore the operator $$x$$ is Hermitian. The $$*$$ above is just complex conju
 
 How are eigenvalues and eigenvectors computed for continuous operators? For position the operator is $$x$$ and its eigenvalues are denoted by $$x_0$$. The eigenequation is
 
+
 $$
 x\psi(x) = x_0 \psi(x)
 $$
@@ -257,9 +268,11 @@ $$
 \end{align*}
 $$
 
+
 It's also important to note that this delta-function model of position is a mathematical idealization. If wavefunctions did in fact collapse to delta-functions when position was measured, the uncertainty in position would be zero and, because of the position-momentum uncertainty relation, this would force momentum uncertainty to be infinity, which isn't physically meaningful.
 
 What are the eigenfunctions of momentum? The set-up and solution are the same, except we now write $$\bar\psi$$ for a wave function in momentum space:
+
 
 $$
 p\bar\psi(p) = p_0\bar\psi(p) \\
@@ -308,6 +321,7 @@ Which is undefined. This reflects the fact that plane-wave momentum eigenstates 
 Generally speaking, a state vector $$\ket{\Psi}$$ can be represented in any basis. For example, in the $$x$$ basis $$\psi(x) = \bk{x}{\Psi}$$, in the momentum basis $$\bar\psi(p) = \bk{p}{\Psi}$$, etc. Because these representations ultimately correspond to the same state, namely $$\ket{\Psi}$$, there must be a way to transform between them. How do we transform between the $$x$$ and $$p$$ basis? 
 
 The trick is to use the identity operator:
+
 
 $$
 I = \int \ket{x}\bra{x} \cdot \,dx
@@ -380,6 +394,7 @@ As a practical note, when working with operators it's helpful to supply them wit
 
 Going back to the discussion of commutators, we found that two observables are simultaneously knowable iff their operators commute. Do the operators for $$x$$ and $$p$$ commute? The answer is no. Given $$\mathbf{X}=x$$ and $$\mathbf{P}=-i\hbar d/dx $$ the commutator is
 
+
 $$
 [\mathbf{X}, \mathbf{P}] = i\hbar
 $$
@@ -391,6 +406,7 @@ Which means position and momentum aren't simultaneously knowable—measuring one
 $$
 \sigma_x \sigma_p \ge \frac{\hbar}{2}
 $$
+
 
 The lower limit on simultaneous uncertainty is reached when $$\psi$$ is a Gaussian (equivalently, when $$\bar \psi$$ is, since the Fourier transform of a Gaussian is a Gaussian).
 
@@ -407,11 +423,13 @@ $$
 \end{align*}
 $$
 
+
 ### The Classical Connection 
 
 In CM momentum is mass times velocity, while in QM momentum is an observable represented by a Hermitian operator. How are these two pictures related, and is there a general bridge from CM to QM? 
 
 The closest we come to a classical-quantum connection is through expected values. For example, in QM the classical notion of velocity corresponds to 
+
 
 $$
 v \leftrightarrow \frac{d}{dt} \left< \mathbf{X} \right>
@@ -466,6 +484,7 @@ The quantum result mirrors the classical one _in expectation_, but with a subtle
 $$
 \left<\frac{dV}{dx}\right> \neq \frac{dV}{dx} \bigg|_{x=\left<x\right>}
 $$
+
 
 If the right-hand side held, we could think of a particle as classically "being" at $$\left<x\right>$$ and moving according to the potential there, just like a classical particle does, but this isn't the case. In QM, wavefunctions are spread out in space and therefore "feel" potentials as a distribution—the entire potential function needs to be considered. If, however, the force $$dV/dx$$ is approximately constant across the width of the wavefunction—or equivalently, if the wavefunction is narrow compared to the scale on which $$dV/dx$$ varies—then the $$\neq$$ can be replaced by $$=$$, which is the classical limit. Taylor expanding $$V'(x)$$ around $$\left<x\right>$$ shows the leading correction is $$\tfrac{1}{2}V'''(\left<x\right>)\sigma_x^2$$, so the classical equality is exact whenever $$V$$ is at most quadratic.
 

@@ -51,7 +51,11 @@ The network has six sigmoid nodes (tanh) and three linear nodes.  Actions are as
 
 The action performed at a given timestep is an index into the action-list:
 
-$$a_t = \arg\max{[W_2\tanh{(W_1s_t)]}}$$
+
+$$
+a_t = \arg\max{[W_2\tanh{(W_1s_t)]}}
+$$
+
 
 ## Genetic Algorithms: The Optimizer
 Brains are standard feed-forward neural nets, but they're optimized in an interesting way. Neural nets typically train using backpropagation which requires ground-truth feedback.  In the context of the agent there isn't really any ground-truth.  Agent's lifespans are measured and used this to define "error", but the length of time that an agent lives doesn't inform _what_ made the agent live that long.  For instance, if an agent rotates in place every few seconds and then moves towards food every few seconds then was it the rotating in place that made the agent successful or the moving towards food?  Obviously we know it's the moving towards food, but the lifespan measurement doesn't distinguish those.  To deal with ambiguous feedback like this we use an optimization algorithm that doesn't require continuous feedback, we use a genetic algorithm called Enforced SubPopulations, or ESP.

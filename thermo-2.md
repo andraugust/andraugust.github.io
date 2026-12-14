@@ -48,9 +48,11 @@ Thus, an ideal gas's state is really only two dimensional. For example, to the f
 
 The energy of a thermal system is defined by its **internal energy** $$U$$, which is simply the total kinetic and potential energy of all its particles.
 
-To calculate $$U$$, we could in principle sum the energy of each particle in a system, but thermodynamics is about analyzing large systems using a small number of macroscopic variables, ignoring underlying particles, so we'd like to take a different approach. There's also a historical reason: when thermodynamics was developed, the microscopic structure of matter wasn't yet understood, so such a sum wasn't even an option. A macroscopic definition of $U$ was developed instead, and it's what we'll use here.
+To calculate $$U$$, we could in principle sum the energy of each particle in a system, but thermodynamics is about analyzing large systems using a small number of macroscopic variables, ignoring underlying particles, so we'd like to take a different approach. There's also a historical reason: when thermodynamics was developed, the microscopic structure of matter wasn't yet understood, so such a sum wasn't even an option. A macroscopic definition of $$U$$ was developed instead, and it's what we'll use here.
 
 The thermodynamic definition of $$U$$ comes from the **first law of thermodynamics** which describes energy flow and says that internal energy changes through just two mechanisms: work $$W$$ and heat $$Q$$
+
+
 $$
 \Delta U = Q + W
 $$
@@ -75,6 +77,7 @@ $$
 dW_{\text{mechanical}} = -P\ dV
 $$
 
+
 In general, work takes the form of an extensive displacement times an intensive "force". Going forward, I'll just focus on mechanical work and refer to it simply as $$W$$.
 
 Let's look at two common processes involving work.
@@ -93,7 +96,10 @@ Q &= -W \\
 \end{align}
 $$
 
+
 **Adiabatic processes**. An adiabatic process is one where no heat enters or leaves a system. In practice, this happens when a system is thermally insulated from its environment. How does internal energy change in this case? From the first law,
+
+
 $$
 \Delta U = W
 $$
@@ -133,9 +139,11 @@ $$
 C = \frac{\partial Q}{\partial T}
 $$
 
+
 Heat capacity is defined as the amount of heat needed to raise a system's temperature by 1K, or as I like to think of it, the energy a system gains/loses when it equilibrates with a reservoir that's 1K hotter/cooler than it.
 
 Heat capacity depends on the constraints of the process. Specifically, whether the process takes place under constant volume or constant pressure conditions. Under constant volume conditions no work is done, so
+
 
 $$
 \begin{align}
@@ -235,6 +243,7 @@ $$
 \eta = \frac{W}{Q_H} = 1 - \frac{Q_C}{Q_H}
 $$
 
+
 ### Examples
 
 
@@ -265,9 +274,12 @@ df = \grad f \cdot d\mathbf{r} \\
 
 
 The energy of a thermodynamic system is captured by the fundamental thermodynamic relation:
+
+
 $$
 dU = T\ dS + \sum_i X_i\ dY_i
 $$
+
 
 Here, $$X_i$$ is a generalized force and $$Y_i$$ is the corresponding generalized displacement, together they account for a type of __work__. Here are a few examples of force-displacement pairs:
 

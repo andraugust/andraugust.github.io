@@ -25,13 +25,21 @@ Given the ability to respond to texture, and the correspondence between texture 
 
 Let $$X$$ be a $$N \times M \times K$$ matrix containing the output of a convolutional layer in a VGG type network.  $$N$$ and $$M$$ are the spatial shapes determined by the width and height of the input image, and $$K$$ is the channel shape determined by the number of conv filters in the layer.  Now treat each channel like a $$NM \times K$$ vector and take the inner product between each pair of channel vectors to form the so-called _style matrix_
 
-$$G = \frac{1}{NM} X^TX$$
+
+$$
+G = \frac{1}{NM} X^TX
+$$
+
 
 We've normalized by spatial shape because we don't want input shape to influence the magnitude of entries in $$G$$.
 
 We'll compute $$G$$ for the source image and compute $$\tilde{G}$$ for the destination image and do gradient descent on the destination image until $$G \approx \tilde{G}$$.  In particular, we'll minimize
 
-$$\frac{1}{K^2}\sum_{ij}{(G_{ij} - \tilde{G}_{ij}(D))^2}$$
+
+$$
+\frac{1}{K^2}\sum_{ij}{(G_{ij} - \tilde{G}_{ij}(D))^2}
+$$
+
 
 with respect to the destination image $$D$$. The factor $$K^2$$ is there because this is an average.
 

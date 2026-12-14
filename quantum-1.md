@@ -74,6 +74,7 @@ $$
 p_i = \lvert\bk{i}{\psi}\rvert^2 = \bk{\psi}{i}\bk{i}{\psi}
 $$
 
+
 Effectively $$\ket{\psi}$$ is getting projected onto the basis of interest and then squared. 
 
 If components encode measurement probabilities, what are the components of, say, an $$\ket{+x}$$ state in the $$z$$-basis? It depends on what "an $$x$$ state" means in $$z$$-language — which is what we'll work out next.
@@ -107,6 +108,7 @@ $$
 $$
 \ket{-y} = \frac{1}{\sqrt{2}} \ket{+z} - \frac{i}{\sqrt{2}} \ket{-z}
 $$
+
 
 It's important to point out that states and measurement outcomes are different objects in QM, in a way they aren't classically. Classically, the state $$(q,p)$$ and the measurement outcome $$(q,p)$$ are the same tuple of numbers. In QM, the state $$\ket{+z}$$ is a vector in Hilbert space, while the measurement outcome is a real number ($$+1$$). They are categorically different.
 
@@ -188,6 +190,7 @@ $$
 								\end{pmatrix} \\
 \end{align*}
 $$
+
 
 These matrices are interesting because along with the 2x2 identity matrix they form a basis in which any 2x2 Hermitian matrix can be expressed. In other words if $$\sigma_i$$ denotes a Pauli matrix (including the identity) and $$a_i$$ is a real coefficient, then
 

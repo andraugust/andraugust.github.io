@@ -48,19 +48,41 @@ Here, $$P(\text{bsf} \vert r)$$ is the probability that candidate $$r$$ will be 
 
 Here's an example of how to do this. Suppose there are 5 candidates and we're about to interview candidate 3. The following are possible rank outcomes, ordered left to right by order of interview:
 
-$$\rightarrow \text{34152}$$
 
-$$\rightarrow \text{43251}$$
+$$
+\rightarrow \text{34152}
+$$
 
-$$\text{32514}$$
 
-$$\rightarrow \text{45312}$$
+$$
+\rightarrow \text{43251}
+$$
 
-$$\rightarrow \text{45321}$$
 
-$$\text{23451}$$
+$$
+\text{32514}
+$$
 
-$$\vdots$$
+
+$$
+\rightarrow \text{45312}
+$$
+
+
+$$
+\rightarrow \text{45321}
+$$
+
+
+$$
+\text{23451}
+$$
+
+
+$$
+\vdots
+$$
+
 
 These are the ranks we would know if we interviewed to the end. If we're at $$r=3$$, the arrowed outcomes are the ones for which $$\text{bsf}=True$$. Our job is to count the number of arrowed outcomes and divide by the total number of possible outcomes.
 
@@ -71,7 +93,11 @@ Putting this all together we get
 <div style="overflow-x: scroll;"> $$P(\text{bsf} \vert r )=\frac{1}{R!} \sum_{i=1}^{R-r+1}N(i)$$ </div>
 where
 
-$$N(i) = \binom{R-i}{r-1}(r-1)!(R-r)!$$
+
+$$
+N(i) = \binom{R-i}{r-1}(r-1)!(R-r)!
+$$
+
 
 The binomial coefficient comes from choosing which ranks to put on the left of $$r$$, and the factorials come from the permutations. The normalization constant $$1/R!$$ is the total number of possible rank orderings.
 
