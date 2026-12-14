@@ -25,3 +25,4 @@ exclude:
   - song_template.html
   - songbook_template.html
   - hiring-problem/*.py
+  - scripts
