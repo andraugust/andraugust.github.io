@@ -35,7 +35,7 @@ $$
 $$
 
 
-In other words, adding null points doesn't do anything to the output. Clearly $$0$$ is always a null point, and if it's the only point the null space is *trivial*. But what we really care about are *non-tivial* null spaces, so how do we determine if that's the case? By the rank-nullity theorem, 
+Points in the null space are *ignored* by $$A$$. Adding them to any input gives the same output as not adding them. In other words, the null space contains all of the collapsing points. Clearly $$0$$ is always in $$\operatorname{null}(A)$$. If it's the only point then the null space is *trivial*. We really just care about *non-tivial* null spaces, so how do we determine if $$\operatorname{null}(A)$$ is non-trivial? By the rank-nullity theorem,
 
 
 $$
@@ -43,9 +43,7 @@ $$
 $$
 
 
-For example, the matrix above has null dimension 1, so it's non-trivial and each point on that dimension is invisible to $$A$$, so $$z$$'s "portion" of the domain gets ignored and the corresponding part of the codomain is left empy.
-
-The null space of the matrix above is on the line $$t\ (1\ -2\ 1)^\top$$, for $$t \in\mathbb{R}$$. So each point
+For example, the matrix above has null dimension 1, specifically the line $$t\ (1\ -2\ 1)^\top$$, for $$t \in\mathbb{R}$$, so it's non-trivial and each point
 
 
 $$
