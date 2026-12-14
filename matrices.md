@@ -129,7 +129,7 @@ A^+ = \frac{1}{36}\begin{pmatrix} -23 & -6 & 11 \\ -2 & 0 & 2 \\ 19 & 6 & -7 \en
 $$
 
 
-$A^+A$ looks nothing like an identity:
+$$A^+A$$ looks nothing like an identity:
 
 
 $$
@@ -137,9 +137,9 @@ A^+A = \frac{1}{6}\begin{pmatrix} 5 & 2 & -1 \\ 2 & 2 & 2 \\ -1 & 2 & 5 \end{pma
 $$
 
 
-so how does $A^+$ act like an inverse? Consider a point $x$ having $x^\top v=0$ for all $v \in \operatorname{null}(A)$. Such an $x$ has no component in $A$'s null space, so it doesn't realize $A$'s rank-deficiency. We therefore expect $A^+$ to act exactly like an inverse on these points. For example, $x=(1,1,1)^\top$ satisfies $$x^\top (1,-2,1)^\top = 0$$, and indeed $A^+ Ax = x$.
+so how does $$A^+$$ act like an inverse? Consider a point $$x$$ having $$x^\top v=0$$ for all $$v \in \operatorname{null}(A)$$. Such an $$x$$ has no component in $$A$$'s null space, so it doesn't realize $$A$$'s rank-deficiency. We therefore expect $$A^+$$ to act exactly like an inverse on these points. For example, $$x=(1,1,1)^\top$$ satisfies $$x^\top (1,-2,1)^\top = 0$$, and indeed $$A^+ Ax = x$$.
 
-Now consider a point that *does* have a component in $\operatorname{null}(A)$, such as $(1,0,0)^\top$,
+Now consider a point that *does* have a component in $$\operatorname{null}(A)$$, such as $$(1,0,0)^\top$$,
 
 
 $$
@@ -152,7 +152,7 @@ A^{+} \begin{pmatrix} 1 \\ 4 \\ 7 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 5 \
 $$
 
 
-This point isn't recovered, as expected. Instead we get it back with its projection onto $v$ *removed*:
+This point isn't recovered, as expected. Instead we get it back with its projection onto $$v$$ *removed*:
 
 
 $$
@@ -160,7 +160,7 @@ x - \frac{x^\top v}{v^\top v}\,v = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{
 $$
 
 
-So $A^+$ does the best it can to recover $x$ despite $A$ throwing some of its information away.
+So $$A^+$$ does the best it can to recover $$x$$ despite $$A$$ throwing some of its information away.
 
 
 
