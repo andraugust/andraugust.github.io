@@ -112,16 +112,12 @@ $$
 L = LI = L(AR) = (LA)R=R.
 $$
 
-
-These results apply to full rank matrices. If a matrix isn't full rank, it can still have a pseudoinverse. For example,
-
-
+These results apply to *full rank* matrices. If a matrix isn't full rank, it can still have a pseudoinverse. For example,
 $$
 A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}
 $$
 
-
-isn't full rank. It's pseudoinverse is
+isn't full rank but it has the pseudoinverse
 
 
 $$
@@ -129,12 +125,30 @@ A^+ = \frac{1}{36}\begin{pmatrix} -23 & -6 & 11 \\ -2 & 0 & 2 \\ 19 & 6 & -7 \en
 $$
 
 
-The product looks nothing like an identity
+$A^+A$ looks nothing like an identity:
 
 
 $$
-A^+A = \frac{1}{6}\begin{pmatrix} 5 & 2 & -1 \\ 2 & 2 & 2 \\ -1 & 2 & 5 \end{pmatrix} \neq I
+A^+A = \frac{1}{6}\begin{pmatrix} 5 & 2 & -1 \\ 2 & 2 & 2 \\ -1 & 2 & 5 \end{pmatrix}
 $$
+
+so how does $A^+$ act like an inverse? Consider a point $x$ having $x^\top v=0$ for all $v \in \operatorname{null}(A)$. Such an $x$ has no component in $A$'s null space, so it doesn't realize $A$'s rank-deficiency. We therefore expect $A^+$ to act exactly like an inverse on these points. For example, $x=(1,1,1)^\top$ satisfies $$x^\top (1,-2,1)^\top = 0$$, and indeed $A^+ Ax = x$.
+
+Now consider an input that *does* have a component in $\operatorname{null}(A)$, such as $(1,0,0)^\top$,
+$$
+A \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 1 \\ 4 \\ 7 \end{pmatrix}
+$$
+
+$$
+A^{+} \begin{pmatrix} 1 \\ 4 \\ 7 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix} \ne \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}
+$$
+
+The original input isn't recovered, as expected. Instead we get it back with its projection onto $v$ *removed*:
+$$
+x - \frac{x^\top v}{v^\top v}\,v = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix}
+$$
+So $A^+$ does the best it can to recover the original vector despite $A$ throwing information away.
+
 
 
 ## Diagonalization
