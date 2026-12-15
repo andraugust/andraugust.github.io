@@ -27,7 +27,7 @@ contains two linearly independent vectors - the first and second (the third equa
 
 Geometrically, rank tells you the dimension of $$A$$'s image. For example, the $$3 \times3$$ matrix above maps vectors from $$\mathbb{R}^3$$ to $$\mathbb{R}^3$$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
 
-When a matrix is less than full rank we can actually figure out which points in the domain collapse to the same image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points that map to $$y_0$$. We'll do this by taking advantage of $$A$$'s null space, which is defined as
+When a matrix is less than full rank we can actually figure out which points in the domain collapse to the same image. Pick an arbitrary $$x_0$$ and let $$y_0 = Ax_0$$. We want to find all points that map to $$y_0$$. We'll do this by taking advantage of $$A$$'s null space, defined as
 
 
 $$
@@ -61,7 +61,7 @@ y = \sum_{i=1}^n \mathbf{a}_ix_i
 $$
 
 
-where $$\mathbf{a}_i$$ are the columns of $$A$$. If some $$\mathbf{a}_i$$ can be written in terms of the others, those redundant $$\mathbf{a}_i$$ add no new dimensions to the image.
+where $$\mathbf{a}_i$$ are the columns of $$A$$. If some $$\mathbf{a}_i$$ can be written as a linear combination of the others, those redundant $$\mathbf{a}_i$$ add no new dimensions to the image.
 
 ## Inversion
 
@@ -135,7 +135,7 @@ A^+A = \frac{1}{6}\begin{pmatrix} 5 & 2 & -1 \\ 2 & 2 & 2 \\ -1 & 2 & 5 \end{pma
 $$
 
 
-so how does $$A^+$$ act like an inverse? Consider a point $$x$$ having $$x^\top v=0$$ for all $$v \in \operatorname{null}(A)$$. Such an $$x$$ has no component in $$A$$'s null space, so it doesn't realize $$A$$'s rank-deficiency. We therefore expect $$A^+$$ to act exactly like an inverse on these points. For example, $$x=(1,1,1)^\top$$ satisfies $$x^\top (1,-2,1)^\top = 0$$, and indeed $$A^+ Ax = x$$.
+so how does $$A^+$$ act like an inverse? Consider a point $$x$$ having $$x^\top z=0$$ for all $$z \in \operatorname{null}(A)$$. Such an $$x$$ has no component in $$A$$'s null space, so it doesn't *realize* $$A$$'s rank-deficiency. We therefore expect $$A^+$$ to act exactly like an inverse on these points. For example, $$x=(1,1,1)^\top$$ satisfies $$x^\top (1,-2,1)^\top = 0$$, and indeed $$A^+ Ax = x$$.
 
 Now consider a point that *does* have a component in $$\operatorname{null}(A)$$, such as $$(1,0,0)^\top$$,
 
@@ -145,11 +145,11 @@ A^+ A \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix} = \frac{1}{6}\begin{pmatrix} 5 \
 $$
 
 
-The original point isn't recovered, as expected. Instead, we get it back with its projection onto $$v$$ *removed*:
+The original point isn't recovered, as expected. Instead, we get it back with its projection onto $$z$$ *removed*:
 
 
 $$
-x - \frac{x^\top v}{v^\top v}\,v = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix} = A^+ Ax
+x - \frac{x^\top z}{v^\top z}\,z = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{pmatrix} = A^+ Ax
 $$
 
 
