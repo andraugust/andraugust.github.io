@@ -185,7 +185,7 @@ $$
 
 This is the diagonalization of $$A$$. It's useful for calculating powers of $$A$$ because $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to compute because (as long as the function is analytic) $$f(A)$$ can be represented by a power series, and applying the power formula to each term in the series gives $$f(A) = Vf(\Lambda)V^{-1}$$.
 
-Not all square matrices can be diagonalized. For example, consider
+Not all matrices can be diagonalized. For example, consider
 
 
 $$
@@ -193,7 +193,7 @@ $$
 $$
 
 
-This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so this matrix isn't diagonalizable. This seems to suggest that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
+This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so this matrix isn't diagonalizable. This suggests that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
 
 
 $$
@@ -201,7 +201,7 @@ $$
 $$
 
 
-The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, so it seems we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
+The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, suggesting we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
 
 
 $$
@@ -218,14 +218,23 @@ A - 1I &= \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix} \\[4
 $$
 
 
-So $$\lambda=1$$ has two eigenvectors, making a total of three and enabling the original matrix to be diagonalized.
+So there are three eigenvalues altogether, enabling the original matrix to be diagonalized.
 
-These examples demonstrate a more general rule for determining diagonalizability, which involves counting the algabraic multiplicity and geometric multiplicity of each eigenvalue:
+These examples demonstrate the general rule for determining diagonalizability, which involves counting two things:
 
-* *Algabraic multiplicity* is the power of the polynomial term in the fully factored characteristic equation
-* *Geometric multiplicity* is the number of linearly independent eigenvectors
+* *Algabraic multiplicity*: how many times $$\lambda$$ has a root in the characteristic polynomial (equal to the power of its fully-factored polynomial term)
 
-A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 (such as $$(\lambda-4)$$) automatically pass, so only those of higher order (like $$(\lambda-4)^2$$) need checking.
+* *Geometric multiplicity*: the number of its linearly independent eigenvectors, given by 
+
+
+  $$
+  n - \operatorname{rank}(A-\lambda I)
+  $$
+
+
+* 
+
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that a $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
 
 
 
