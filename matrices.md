@@ -165,7 +165,7 @@ Av = \lambda v
 $$
 
 
-These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v\rarr0$$ and $$0 \rarr 0$$, therefore $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$, so
+These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v\rarr0$$ and $$0 \rarr 0$$, so $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$:
 
 
 $$
@@ -173,7 +173,7 @@ $$
 $$
 
 
-This is the *characteristic equation*. It's a polynomial of order $$n$$ in $$\lambda$$ and it's what we use to solve for the eigenvalues. After solving for the eigenvalues we get the corresponding eigenvectors by plugging each $$\lambda$$ into $$Av = \lambda v$$ and solving for $$v$$.
+This is the *characteristic equation*. It's a polynomial of order $$n$$ in $$\lambda$$ and it's what we use to solve for the eigenvalues. After doing so, we get the corresponding eigenvectors by plugging each $$\lambda$$ into $$Av = \lambda v$$ and solving for $$v$$.
 
 Stacking the eigenvectors into columns of a matrix $$V$$ and the eigenvalues into a diagonal matrix $$\Lambda$$ allows us to write $$AV = V\Lambda$$, or
 
@@ -183,7 +183,7 @@ A = V \Lambda V^{-1}
 $$
 
 
-This is the diagonalization of $$A$$. It's a useful form because calculating powers of $$A$$ becomes simply $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to compute because (as long as the function is analytic) it can be represented by a power series, and applying the power formula gives us $$f(A) = Vf(\Lambda)V^{-1}$$.
+This is the diagonalization of $$A$$. It's useful for calculating powers of $$A$$ because $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to compute because (as long as the function is analytic) $$f(A)$$ can be represented by a power series, and applying the power formula to each term in the series gives $$f(A) = Vf(\Lambda)V^{-1}$$.
 
 Not all square matrices can be diagonalized. For example, consider
 
@@ -201,7 +201,7 @@ $$
 $$
 
 
-The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, so it seems we'll end up with a deficient number of eigenvectors. Let's see what happens. For $$v(\lambda=4)$$ we get one eigenvector $$(1,1,1)^\top$$. For $$v(\lambda=1)$$ we actually get two:
+The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, so it seems we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
 
 
 $$
@@ -220,12 +220,12 @@ $$
 
 So $$\lambda=1$$ has two eigenvectors, making a total of three and enabling the original matrix to be diagonalized.
 
-These examples demonstrate a more general rule for determining diagonalizability, which is to count the algabraic multiplicity and geometric multiplicity of each eigenvalue:
+These examples demonstrate a more general rule for determining diagonalizability, which involves counting the algabraic multiplicity and geometric multiplicity of each eigenvalue:
 
-* *Algabraic multiplicity* is the power of its polynomial term in the fully factored characteristic equation
+* *Algabraic multiplicity* is the power of the polynomial term in the fully factored characteristic equation
 * *Geometric multiplicity* is the number of linearly independent eigenvectors
 
-A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 automatically pass, so only those of higher order need checking.
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 (such as $$(\lambda-4)$$) automatically pass, so only those of higher order need checking.
 
 
 
