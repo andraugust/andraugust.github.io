@@ -165,7 +165,7 @@ Av = \lambda v
 $$
 
 
-These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v \mapsto 0$$ and $$0 \mapsto 0$$, so $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$:
+These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$ we start by writing $$(A-\lambda I)v = 0$$. This shows us that $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v \mapsto 0$$ and $$0 \mapsto 0$$, so $$A- \lambda I$$ is singular, and singular matrices have $$\det=0$$:
 
 
 $$
@@ -173,7 +173,7 @@ $$
 $$
 
 
-This is the *characteristic equation*. It's a polynomial of order $$n$$ in $$\lambda$$ and it's what we use to solve for the eigenvalues. After doing so, we get the corresponding eigenvectors by plugging each $$\lambda$$ into $$Av = \lambda v$$ and solving for $$v$$.
+This is a polynomial of order $$n$$ in $$\lambda$$, which when solved gives us the eigenvalues. This equation is called the *characteristic polynomial*. After solving it we get each eigenvalue's eigenvector plugging $$\lambda_i$$ into $$Av = \lambda v$$ and solving for $$v$$.
 
 Stacking the eigenvectors into columns of a matrix $$V$$ and the eigenvalues into a diagonal matrix $$\Lambda$$ allows us to write $$AV = V\Lambda$$, or
 
@@ -183,7 +183,7 @@ A = V \Lambda V^{-1}
 $$
 
 
-This is the diagonalization of $$A$$. It's useful for calculating powers of $$A$$ because $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to compute because (as long as the function is analytic) $$f(A)$$ can be represented by a power series, and applying the power formula to each term in the series gives $$f(A) = Vf(\Lambda)V^{-1}$$.
+This is the diagonalization of $$A$$. It's useful for calculating powers of $$A$$ because $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to calculate because (as long as the function is analytic) $$f(A)$$ can be represented by a power series, and applying the power formula to each term in the series gives $$f(A) = Vf(\Lambda)V^{-1}$$.
 
 Not all matrices can be diagonalized. For example, consider
 
@@ -193,7 +193,7 @@ $$
 $$
 
 
-This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so this matrix isn't diagonalizable. This suggests that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
+This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so this matrix isn't diagonalizable. This result suggests that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
 
 
 $$
@@ -201,7 +201,7 @@ $$
 $$
 
 
-The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, suggesting we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
+It's characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$. There are two eigenvalues, 4 and 1, suggesting we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
 
 
 $$
@@ -218,11 +218,11 @@ A - 1I &= \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix} \\[4
 $$
 
 
-So there are three eigenvalues altogether, enabling the original matrix to be diagonalized.
+So there are three eigenvectors altogether, enabling the original matrix to be diagonalized.
 
-These examples demonstrate the general rule for determining diagonalizability, which involves counting two things:
+These examples demonstrate a general counting rule for determining diagonalizability:
 
-* *Algabraic multiplicity*: how many times $$\lambda$$ has a root in the characteristic polynomial (equal to the power of its fully-factored polynomial term)
+* *Algabraic multiplicity*: how many times $$\lambda$$ has a root in the characteristic polynomial (equal to the power of its fully-factored polynomial term).
 
 * *Geometric multiplicity*: the number of its linearly independent eigenvectors, given by 
 
@@ -232,7 +232,7 @@ $$
 $$
 
 
-A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that a $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Any $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
 
 
 
