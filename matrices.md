@@ -165,7 +165,7 @@ Av = \lambda v
 $$
 
 
-These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v\rarr0$$ and $$0 \rarr 0$$, so $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$:
+These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v \mapsto 0$$ and $$0 \mapsto 0$$, so $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$:
 
 
 $$
@@ -225,7 +225,7 @@ These examples demonstrate a more general rule for determining diagonalizability
 * *Algabraic multiplicity* is the power of the polynomial term in the fully factored characteristic equation
 * *Geometric multiplicity* is the number of linearly independent eigenvectors
 
-A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 (such as $$(\lambda-4)$$) automatically pass, so only those of higher order need checking.
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 (such as $$(\lambda-4)$$) automatically pass, so only those of higher order (like $$(\lambda-4)^2$$) need checking.
 
 
 
