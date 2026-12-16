@@ -43,7 +43,7 @@ $$
 $$
 
 
-For example, the matrix above has null dimension 1, specifically the line $$t\ (1\ -2\ 1)^\top$$, for $$t \in\mathbb{R}$$, so it's non-trivial and each point
+For example, the matrix above has null dimension 1, making it non-trivial (dim > 0). The null space is the line $$t\ (1\ -2\ 1)^\top$$, for $$t \in\mathbb{R}$$, so each point
 
 
 $$
@@ -153,11 +153,85 @@ x - \frac{x^\top z}{v^\top z}\,z = \frac{1}{6}\begin{pmatrix} 5 \\ 2 \\ -1 \end{
 $$
 
 
-So $$A^+$$ does the best it can to recover $$x$$ despite $$A$$ throwing information away.
-
-
+So $$A^+$$ does its best to recover $$x$$ despite $$A$$ throwing information away.
 
 ## Diagonalization
+
+In general, square matrices rotate and scale their inputs, but some special directions only get scaled:
+
+
+$$
+Av = \lambda v
+$$
+
+
+These directions $$v$$ are called *eigenvectors* and each one has an associated *eigenvalue* $$\lambda$$. To find $$\{(v_i,\lambda_i)\}$$, we start by writing $$(A-\lambda I)v = 0$$. We know $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v\rarr0$$ and $$0 \rarr 0$$, therefore $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$, so
+
+
+$$
+\det(A-\lambda I) = 0
+$$
+
+
+This is the *characteristic equation*. It's a polynomial of order $$n$$ in $$\lambda$$ and it's what we use to solve for the eigenvalues. After solving for the eigenvalues we get the corresponding eigenvectors by plugging each $$\lambda$$ into $$Av = \lambda v$$ and solving for $$v$$.
+
+Stacking the eigenvectors into columns of a matrix $$V$$ and the eigenvalues into a diagonal matrix $$\Lambda$$ allows us to write $$AV = V\Lambda$$, or
+
+
+$$
+A = V \Lambda V^{-1}
+$$
+
+
+This is the diagonalization of $$A$$. It's a useful form because calculating powers of $$A$$ becomes simply $$A^n = V \Lambda^n V^{-1}$$. Similarly, functions of $$A$$ become easy to compute because (as long as the function is analytic) it can be represented by a power series, and applying the power formula gives us $$f(A) = Vf(\Lambda)V^{-1}$$.
+
+Not all square matrices can be diagonalized. For example, consider
+
+
+$$
+\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}
+$$
+
+
+This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so this matrix isn't diagonalizable. This seems to suggest that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
+
+
+$$
+\begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}
+$$
+
+
+The characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$ with solutions $$\lambda=4$$ and $$\lambda=1$$. There are two eigenvalues, so it seems we'll end up with a deficient number of eigenvectors. Let's see what happens. For $$v(\lambda=4)$$ we get one eigenvector $$(1,1,1)^\top$$. For $$v(\lambda=1)$$ we actually get two:
+
+
+$$
+\begin{align*}
+A - 1I &= \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix} \\[4pt]
+(A - I)v = 0
+  &\implies \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix}
+            \begin{pmatrix} v_1 \\ v_2 \\ v_3 \end{pmatrix}
+          = \begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix} \\[4pt]
+  &\implies v_1 + v_2 + v_3 = 0 \\
+  &\implies v = \begin{pmatrix} -v_2-v_3 \\ v_2 \\ v_3 \end{pmatrix} \\
+  &\implies v = v_2 \begin{pmatrix} -1 \\ 1 \\ 0 \end{pmatrix} + v_3 \begin{pmatrix} -1 \\ 0 \\ 1 \end{pmatrix} \\[4pt]
+\end{align*}
+$$
+
+
+So $$\lambda=1$$ has two eigenvectors, making a total of three and enabling the original matrix to be diagonalized.
+
+These examples demonstrate a more general rule for determining diagonalizability, which is to count the algabraic multiplicity and geometric multiplicity of each eigenvalue:
+
+* *Algabraic multiplicity* is the power of its polynomial term in the fully factored characteristic equation
+* *Geometric multiplicity* is the number of linearly independent eigenvectors
+
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that eigenvalues with algabraic multiplicity 1 automatically pass, so only those of higher order need checking.
+
+
+
+
+
+
 
 
 
