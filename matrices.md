@@ -227,12 +227,10 @@ These examples demonstrate the general rule for determining diagonalizability, w
 * *Geometric multiplicity*: the number of its linearly independent eigenvectors, given by 
 
 
-  $$
+$$
   n - \operatorname{rank}(A-\lambda I)
-  $$
+$$
 
-
-* 
 
 A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Note that a $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
 
