@@ -23,7 +23,7 @@ $$
 $$
 
 
-contains two linearly independent vectors - the first and second (the third equals twice the second minus the first) - so its rank is $$2$$. I'm not mentioning whether those vectors are columns or rows because _it doesn't matter_: row rank equals column rank. For matrices of shape $$m \times n$$, this implies that rank can't be more than the smaller dimension: $$\operatorname{rank}(A) \le \min(m,n)$$.
+contains two linearly independent vectors---the first and second (the third equals twice the second minus the first)---so its rank is $$2$$. I'm not mentioning whether those vectors are columns or rows because _it doesn't matter_: row rank equals column rank. For matrices of shape $$m \times n$$, this implies that rank can't be more than the smaller dimension: $$\operatorname{rank}(A) \le \min(m,n)$$.
 
 Geometrically, rank tells you the dimension of $$A$$'s image. For example, the $$3 \times3$$ matrix above maps vectors from $$\mathbb{R}^3$$ to $$\mathbb{R}^3$$, but because its rank is 2 inputs are sent to a 2-dimensional plane instead of being distributed through the full 3-dimensional codomain.
 
@@ -173,7 +173,7 @@ $$
 $$
 
 
-This is a polynomial of order $$n$$ in $$\lambda$$, which when solved gives us the eigenvalues. This equation is called the *characteristic polynomial*. After solving it we get each eigenvalue's eigenvector plugging $$\lambda_i$$ into $$Av = \lambda v$$ and solving for $$v$$.
+This is a polynomial of order $$n$$ in $$\lambda$$, which we solve to get the eigenvalues. This equation is called the **characteristic polynomial**. After solving it we get eigenvectors plugging eeach $$\lambda_i$$ into $$Av = \lambda v$$ and solving for $$v_i$$.
 
 Stacking the eigenvectors into columns of a matrix $$V$$ and the eigenvalues into a diagonal matrix $$\Lambda$$ allows us to write $$AV = V\Lambda$$, or
 
@@ -201,7 +201,7 @@ $$
 $$
 
 
-Its characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$. There are two eigenvalues, 4 and 1, suggesting we'll end up with a deficient number of eigenvectors, but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we get two:
+Its characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$. There are two eigenvalues, 4 and 1, suggesting we'll end up with a deficient number of eigenvectors, but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
 
 
 $$
@@ -218,7 +218,7 @@ A - 1I &= \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix} \\[4
 $$
 
 
-So there are three eigenvectors altogether, allowing diagonalization.
+So there are three eigenvectors altogether and the matrix is diagonalizable.
 
 These examples demonstrate a general counting rule to determine diagonalizability:
 
@@ -234,7 +234,7 @@ $$
 
 A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Any $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
 
-When a matrix isn't diagonalizable the next closest thing is a block diagonalization called *Jordan form*. By "next closest" I mean in the sense that it transforms variables into a space that decouples them *as much as possible*. When a matrix is diagonalizable the eigenspace fully decouples variables. That's why $$\Lambda$$ is diagonal. Undecoupleable variables--the ones missing some eigenvectors--end up with upper diagonal blocks containing 1s that couple them to as few other variables as possible.
+When a matrix isn't diagonalizable the next closest thing is a block diagonalization called **Jordan form**. By "next closest" I mean in the sense that it transforms into a space that decouples variables *as much as possible*. When a matrix is diagonalizable the eigenspace fully decouples variables. That's why $$\Lambda$$ is diagonal. Undecoupleable variables---the ones missing some eigenvectors---end up with upper diagonal blocks containing 1s that couple them to as few other variables as possible.
 
 
 
