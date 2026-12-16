@@ -201,7 +201,7 @@ $$
 $$
 
 
-It's characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$. There are two eigenvalues, 4 and 1, suggesting we'll end up with a deficient number of eigenvectors (2), but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we actually get two:
+Its characteristic equation is $$-(\lambda - 4)(\lambda - 1)^2 = 0$$. There are two eigenvalues, 4 and 1, suggesting we'll end up with a deficient number of eigenvectors, but let's see what happens. For $$\lambda=4$$ we get one eigenvector $$(1,1,1)^\top$$. For $$\lambda=1$$ we get two:
 
 
 $$
@@ -218,23 +218,23 @@ A - 1I &= \begin{pmatrix} 1 & 1 & 1 \\ 1 & 1 & 1 \\ 1 & 1 & 1 \end{pmatrix} \\[4
 $$
 
 
-So there are three eigenvectors altogether, enabling the original matrix to be diagonalized.
+So there are three eigenvectors altogether, allowing diagonalization.
 
-These examples demonstrate a general counting rule for determining diagonalizability:
+These examples demonstrate a general counting rule to determine diagonalizability:
 
-* *Algabraic multiplicity*: how many times $$\lambda$$ has a root in the characteristic polynomial (equal to the power of its fully-factored polynomial term).
+* *Algabraic multiplicity*: the number of times $$\lambda_i$$ has a root in the characteristic polynomial, equal to the power of the (fully-factored) polynomial term. For example, in $$(\lambda - 4)(\lambda - 1)^2$$ 1 has algabraic multiplicity 2 and 4 has algabraic multiplicity 1.
 
-* *Geometric multiplicity*: the number of its linearly independent eigenvectors, given by 
+* *Geometric multiplicity*: the number of linearly independent eigenvectors, given by 
 
 
 $$
-  n - \operatorname{rank}(A-\lambda I)
+n - \operatorname{rank}(A-\lambda_i I)
 $$
 
 
 A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Any $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
 
-
+When a matrix isn't diagonalizable the next closest thing is a block diagonalization called *Jordan form*. By "next closest" I mean in the sense that it transforms variables into a space that decouples them *as much as possible*. When a matrix is diagonalizable the eigenspace fully decouples variables. That's why $$\Lambda$$ is diagonal. Undecoupleable variables--the ones missing some eigenvectors--end up with upper diagonal blocks containing 1s that couple them to as few other variables as possible.
 
 
 
