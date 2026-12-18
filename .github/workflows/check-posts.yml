@@ -1,11 +1,11 @@
-name: Check math formatting
+name: Check post formatting
 
 on:
   push:
   pull_request:
 
 jobs:
-  check-math:
+  check-posts:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -13,3 +13,4 @@ jobs:
         with:
           python-version: "3.x"
       - run: python3 scripts/check_math.py
+      - run: python3 scripts/add_toc.py

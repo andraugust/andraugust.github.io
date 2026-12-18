@@ -1,5 +1,6 @@
 #!/bin/sh
-# Fix math formatting in staged Markdown files before each commit.
+# Before each commit, add a table of contents marker to staged posts that
+# lack one and fix math formatting in staged Markdown files.
 # Installed with: git config core.hooksPath .githooks
 # Skip once with: git commit --no-verify
 
@@ -7,6 +8,7 @@ files=$(git diff --cached --name-only --diff-filter=ACMR -- '*.md')
 [ -z "$files" ] && exit 0
 
 # Note: if a file is only partly staged, its unstaged changes get staged too.
+python3 scripts/add_toc.py --fix $files
 python3 scripts/check_math.py --fix $files
 status=$?
 git add $files
