@@ -10,6 +10,9 @@ thumb: index_icons/texture.png
 
 <a href="neural-style-transfer/banner2.png"><img src="neural-style-transfer/banner2.png"></a>
 
+* TOC
+{:toc}
+
 ## Background
 In the paper [Image Style Transfer Using Convolutional Neural Networks](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Gatys_Image_Style_Transfer_CVPR_2016_paper.pdf), the authors define a neural method for transferring style from one image to another.  The basic idea is to extract texture and color information from a source image and move it to a target image while maintaining the content of the target image.
 

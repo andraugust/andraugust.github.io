@@ -8,6 +8,9 @@ thumb: index_icons/hiring.png
 
 # The Hiring Problem
 
+* TOC
+{:toc}
+
 Suppose you're interviewing candidates for a job and you want to hire the candidate that's most qualified. Due to unusual circumstances that happen to make this an interesting math problem, you can only offer candidates a job immediately after you've interviewed them—you can't interview them all and then return to the one you liked the best—they've moved on :'( 
 
 As you interview candidates you know how they each rank relative to each other, but you don't know how they rank relative to the one's you haven't interviewed yet. The superstar could be at the very end of the line for all you know.

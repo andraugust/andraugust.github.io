@@ -12,17 +12,8 @@ thumb: index_icons/thermo-1.png
 <center><img src="statmech/banner.png" style="zoom:100%;"></center>
 
 
-- [Notes on Statistical Thermodynamics](#notes-on-statistical-thermodynamics)
-  - [Introduction](#introduction)
-  - [Pressure \& The Kinetic Theory of Gases](#pressure--the-kinetic-theory-of-gases)
-  - [Temperature](#temperature)
-  - [The Temperature of a Gas](#the-temperature-of-a-gas)
-  - [The Temperature of a Solid](#the-temperature-of-a-solid)
-  - [The Stability of Equilibrium](#the-stability-of-equilibrium)
-  - [The Energy of a Single Particle](#the-energy-of-a-single-particle)
-  - [Molecules](#molecules)
-  - [Exchanging More Than Energy](#exchanging-more-than-energy)
-  - [Entropy and a Glimpse of Thermodynamics](#entropy-and-a-glimpse-of-thermodynamics)
+* TOC
+{:toc}
 
 ## Introduction
 

@@ -6,6 +6,9 @@ published: false
 
 # Control Part I: Linear Systems
 
+* TOC
+{:toc}
+
 ## Introduction
 
 Control systems is an engineering field concerned with dynamical systems that are subject to external inputs called controls. The field is math-rich, sometimes so much so that it could reasonably be called applied math, but I think of it as closer to engineering because its core objective is to make systems do what we want them to do, rather than sit back and observe their natural behavior.

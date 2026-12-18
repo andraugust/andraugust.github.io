@@ -12,19 +12,8 @@ $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\new
 
 <center><img src="quantum/banner-2.png" style="object-fit:contain;"></center>
 
-- [Quantum Mechanics Part II: Dynamics \& Continuous States](#quantum-mechanics-part-ii-dynamics--continuous-states)
-  - [Dynamics](#dynamics)
-    - [The Time Evolution Operator](#the-time-evolution-operator)
-    - [Solving the Generalized Schrodinger Equation](#solving-the-generalized-schrodinger-equation)
-  - [Continuous States](#continuous-states)
-    - [Making the Transition](#making-the-transition)
-    - [Wave Functions](#wave-functions)
-    - [Continuous Operators](#continuous-operators)
-    - [Position \& Momentum](#position--momentum)
-    - [Changing Basis](#changing-basis)
-    - [Uncertainty](#uncertainty)
-    - [The Classical Connection](#the-classical-connection)
-  - [Last](#last)
+* TOC
+{:toc}
 
 ## Dynamics
 

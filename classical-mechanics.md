@@ -12,20 +12,8 @@ thumb: index_icons/classical.png
 
 This is a summary of classical mechanics based on Leonard Susskind's first book in his series called _The Theoretical Minimum_. The post starts with a discussion of states and dynamics and then derives the various formulations of classical mechanics, touching on symmetries, conservation laws and determinism.
 
-- [Classical Mechanics](#classical-mechanics)
-    - [The Nature of It](#the-nature-of-it)
-    - [Newton's Formulation](#newtons-formulation)
-    - [More Than One Particle](#more-than-one-particle)
-    - [Energy](#energy)
-    - [The Action Principle](#the-action-principle)
-    - [Symmetry and Conservation](#symmetry-and-conservation)
-    - [The Hamiltonian Formulation](#the-hamiltonian-formulation)
-    - [The Phase Space Fluid](#the-phase-space-fluid)
-    - [Poisson Brackets](#poisson-brackets)
-    - [Last](#last)
-      - [Properties \& Principles](#properties--principles)
-      - [Dynamics Equations](#dynamics-equations)
-      - [Definitions](#definitions)
+* TOC
+{:toc}
 
 ### The Nature of It
 

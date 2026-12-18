@@ -10,6 +10,9 @@ thumb: index_icons/threes.png
 
 <center><img src="bellman/dice.JPG"></center>
 
+* TOC
+{:toc}
+
 <center><p>All threes&mdash;the infamous <em>hallelujah</em> roll.</p></center>
 
 ### Threes: How to Play

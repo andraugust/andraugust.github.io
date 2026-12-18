@@ -10,6 +10,10 @@ thumb: index_icons/ships.png
 # Kaggle Ship Detection Challenge
 
 <center><img src="airbus/banner.png"></center>
+
+* TOC
+{:toc}
+
 <br />
 Kaggle's [Ship Detection Challenge](https://kaggle.com/c/airbus-ship-detection) provides satellite images of the ocean with ground-truth labels indicating the locations of ships.  The objective is to make a model that accurately segments ships in a set of testing images.  This post follows my development of such a model.
 

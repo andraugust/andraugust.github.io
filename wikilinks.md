@@ -9,6 +9,9 @@ thumb: index_icons/wiki.png
 
 # The First-Link Taxonomy of Wikipedia
 
+* TOC
+{:toc}
+
 <br />
 <center><img src="../wikilinks/Banner.png" /></center>
 <br />

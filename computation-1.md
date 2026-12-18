@@ -6,6 +6,9 @@ published: false
 
 ## Computation Part I: Models of computation
 
+* TOC
+{:toc}
+
 The questions I want to answer here are:
 
 1. What is the definition of a computer?

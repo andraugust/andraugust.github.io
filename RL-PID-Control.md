@@ -6,6 +6,9 @@ published: false
 
 # RL PID Control
 
+* TOC
+{:toc}
+
 ## Control Background
 
 Control systems are dynamical systems driven by external inputs called _controls_. A common control system is defined by two equations:

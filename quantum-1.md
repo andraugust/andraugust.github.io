@@ -12,14 +12,8 @@ thumb: index_icons/quantum-1.png
 
 $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\newcommand{\bk}[2]{\left<#1\middle|#2\right>}\newcommand{\bke}[3]{\left<#1\middle|#2\middle|#3\right>}$$
 
-- [Quantum Mechanics Part I: States \& Principles](#quantum-mechanics-part-i-states--principles)
-	- [Systems and Experiments](#systems-and-experiments)
-	- [States](#states)
-		- [Spin States](#spin-states)
-	- [Principles](#principles)
-		- [Spin Operators](#spin-operators)
-		- [Sequential Measurement](#sequential-measurement)
-	- [Last](#last)
+* TOC
+{:toc}
 
 ## Systems and Experiments
 

@@ -11,6 +11,10 @@ publish: true
 # The Matrices
 
 <center><img src="matrix/banner.png"></center>
+
+* TOC
+{:toc}
+
 <br />
 
 ## Rank

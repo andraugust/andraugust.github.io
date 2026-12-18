@@ -13,6 +13,9 @@ thumb: index_icons/rl.png
   <iframe width="840" height="472" src="https://www.youtube.com/embed/f2nIKFMyfSg?rel=0" frameborder="0" allowfullscreen></iframe>
 </div>
 
+* TOC
+{:toc}
+
 ## The Agent
 The agent's body has a 'torso' made of acrylic, four wheels for 'taxis', and an arm with two rotational degrees of freedom. The agent's objective is to learn to pull itself forward using its arm. 
 

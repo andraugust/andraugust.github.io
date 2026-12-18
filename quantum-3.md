@@ -12,15 +12,8 @@ $$\newcommand{\bra}[1]{\left<#1\right|}\newcommand{\ket}[1]{\left|#1\right>}\new
 
 <center><img src="quantum/banner-wavefunction.jpg" style="object-fit:contain;"></center>
 
-- [Quantum Mechanics Part III: Joint Systems \& Entanglement](#quantum-mechanics-part-iii-joint-systems--entanglement)
-    - [Joint Systems](#joint-systems)
-    - [Observables](#observables)
-    - [Entanglement](#entanglement)
-    - [Tensor Products](#tensor-products)
-    - [Composite Observables](#composite-observables)
-    - [Product States](#product-states)
-    - [Mixed States](#mixed-states)
-    - [Footnotes](#footnotes)
+* TOC
+{:toc}
 
 
 ### Joint Systems
