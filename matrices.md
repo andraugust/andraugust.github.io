@@ -3,7 +3,7 @@ layout: default
 title: "The Matrices"
 home_title: "The Matrices"
 date: 2026-11-01
-description: "A living collection of matrix properties, because matrices are everywhere and it's nice having a look under the hood."
+description: "A growing collection of matrix properties, because matrices are everywhere and it's nice knowing what's under their hood."
 thumb: index_icons/matrix.png
 publish: true
 ---
