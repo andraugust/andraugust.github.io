@@ -157,6 +157,68 @@ So $$A^+$$ does its best to recover $$x$$ despite $$A$$ throwing information awa
 
 ## Diagonalization
 
+Matrices are basis-independent linear maps. By basis-independent I mean they take the same inputs to the same outputs regardless of which basis is used. The way the map is *represented* though, i.e., the numbers in the matrix, in general depends on the basis, as does the representation of the vectors themself.
+
+For example, consider the matrix 
+
+
+$$
+A = \begin{pmatrix}2&1\\1&2\end{pmatrix}
+$$
+
+
+The basis vectors are the usual ones
+
+
+$$
+e_1 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \qquad e_2 = \begin{pmatrix} 0 \\ 1 \end{pmatrix}
+$$
+
+
+But suppose we want to use a different basis such as
+
+
+$$
+e_1' = \begin{pmatrix} -1 \\ 2 \end{pmatrix}, \qquad e_2' = \begin{pmatrix} 1 \\ -1 \end{pmatrix}
+$$
+
+
+(representated in the current basis). The key observation is that no matter which basis we use, an arbitrary vector $$u$$ stays the same:
+
+
+$$
+\begin{align*}
+u &= x_1 e_1 + x_2 e_2 = x'_1 e'_1 + x'_2 e'_2 \\
+\implies x &= \begin{pmatrix} e'_1 & e'_2 \end{pmatrix} x' \\
+&= E\,x'
+\end{align*}
+$$
+
+
+So to find the representation of $$A$$ in this basis we do
+
+
+$$
+\begin{align*}
+Ax &= y \\
+\implies AEx' &= Ey' \\
+\implies \underbrace{E^{-1}AE}_{A'}\,x' &= y'
+\end{align*}
+$$
+
+
+In this example we get
+
+
+$$
+A' = \begin{pmatrix} 3 & 0 \\ 3 & 1 \end{pmatrix}
+$$
+
+
+So two matrices can look different on the surface but really be the same in that they implement the same map. This raises an interesting question: *do there exist basis changes that diagonalize the matrix*? If the answer is yes, it would greatly simplify calculations because diagonal matrices decouple variables.
+
+For a given matrix and input we always get the same output regardless of the coordinate basis being used. That said, when we change basis the matrix representation, i.e., the numbers in the rows and columns, change  
+
 In general, square matrices rotate and scale their inputs, but some special directions only get scaled:
 
 
@@ -232,14 +294,88 @@ n - \operatorname{rank}(A-\lambda_i I)
 $$
 
 
-A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Any $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking.
+A matrix is diagonalizable exactly when these two are equal for every eigenvalue. Any $$\lambda$$ with algabraic multiplicity 1 automatically passes, so only those of higher order need checking. If geometric multiplicity is less than algabraic multiplicity, the corresponding eigenvalue is said to be *deficient*.
 
-When a matrix isn't diagonalizable the next closest thing is a block diagonalization called **Jordan form**. By "next closest" I mean in the sense that it transforms into a space that decouples variables *as much as possible*. When a matrix is diagonalizable the eigenspace fully decouples variables. That's why $$\Lambda$$ is diagonal. Undecoupleable variables---the ones missing some eigenvectors---end up with upper diagonal blocks containing 1s that couple them to as few other variables as possible.
+When a matrix isn't diagonalizable the next closest thing is **Jordan form**. By "next closest" I mean that Jordan form transforms vectors into a space where their variables are decoupled *as much as possible*. This is in contrast to diagonalizable matrices whose eigenspace fully decouples variables, producing the diagonal $$\Lambda$$ matrix. In Jordan form deficient eigenvalues get upper diagonal blocks of 1s that connect variables together.
+
+Here's an example. Consider
 
 
+$$
+A = \begin{pmatrix} 2 & 1 & 0 \\ -1 & 2 & 1 \\ -1 & 1 & 3 \end{pmatrix}
+$$
 
 
+The characteristic polynomial is $$(2-\lambda)^2(\lambda-3)$$. The $$\lambda=3$$ eigenvalue is straightforward because it doesn't repeat. Its eigenvector is
 
+
+$$
+v_{\lambda=3} = \begin{pmatrix} 1 \\ 1 \\ 2 \end{pmatrix}
+$$
+
+
+The $$\lambda=2$$ eigenvalue repeats and is deficient because it only has one eigenvector
+
+
+$$
+v_{\lambda=2} = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}
+$$
+
+
+We define the second, **generalized eigenvector**, as the one that maps to it:
+
+
+$$
+(A-2I)v'_{\lambda=2} = v_{\lambda=2}
+$$
+
+
+The result is
+
+
+$$
+v'_{\lambda=2} = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}
+$$
+
+
+and the Jordan form is
+
+
+$$
+A = VJV^{-1}, \qquad V = \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \\ 1 & 0 & 2 \end{pmatrix}, \qquad J = \left(\begin{array}{cc|c} 2 & 1 & 0 \\ 0 & 2 & 0 \\ \hline 0 & 0 & 3 \end{array}\right)
+$$
+
+
+In this eigenspace we see that the first two variables are coupled while the third is independent.
+
+For an eigenvalue that's missing one eigenvector we just have to solve $$(A-\lambda I)v_2 = v_1$$ for $$v_2$$. For higher order deficiencies we have to solve a chain of such equations:
+
+
+$$
+(A-\lambda I)v_1 = 0, \qquad (A-\lambda I)v_2 = v_1, \qquad (A-\lambda I)v_3 = v_2
+$$
+
+
+or
+
+
+$$
+(A-\lambda I)^k \,v_k = 0
+$$
+
+
+The $$v_k$$ stack into $$V$$ like usual and the eigenvalues become $$k \times k$$ blocks in $$J$$ that look like
+
+
+$$
+J_k(\lambda) = \begin{pmatrix}
+\lambda & 1 & 0 & \cdots & 0 \\
+0 & \lambda & 1 & \cdots & 0 \\
+\vdots & & \ddots & \ddots & \vdots \\
+0 & \cdots & 0 & \lambda & 1 \\
+0 & \cdots & 0 & 0 & \lambda
+\end{pmatrix}
+$$
 
 
 {% include disqus.html %}
