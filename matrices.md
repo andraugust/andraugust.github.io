@@ -218,7 +218,7 @@ $$
 So two matrices can look different on the surface but actually implement the same map. This raises two interesting questions:
 
 1. Do there exist bases where a matrix is diagonal? If yes, it would greatly simplify calculations because diagonal matrices decouple variables.
-2. Given two matrices, can we determine if they implement the same map?
+2. Given two matrices in different bases, can we determine if they represent the same map? In other words, are the matrices *similar*.
 
 These seemingly unrelated questions turn out to have a related answer. I'll start with the first one because it's relatively easy: to diagonalize we set $$A'$$ to a diagonal matrix $$\Lambda$$ and solve for the corresponding basis transformation $$V$$. This gives us
 
@@ -389,8 +389,10 @@ J_k(\lambda) = \begin{pmatrix}
 $$
 
 
-Jordan form is useful because it facilitates calculates much like the $$\Lambda$$ does, but it also allows us to answer the question posed earlier: *Given two matrices, can we determine if they represent the same map?*.
+Jordan form is useful because it facilitates calculations much like $$\Lambda$$ does, but it also allows us to answer the question posed earlier: *Can we determine if two matrices are similar?*. 
 
-Suppose the two matrices are $$A$$ and $$B$$. If we have the basis transformation 
+If we have the basis transformation $$E$$, the answer is easy, just check if $$A = EBE^{-1}$$. If we don't have $$E$$ the question becomes, does one exist such that $$A=EBE^{-1}$$? The trick to answering this is to represent $$A$$ and $$B$$ in a common form and see if they're the same there---the Jordan basis works for this. If $$A$$ and $$B$$ have the same $$J$$ then they're similar.
+
+
 
 {% include disqus.html %}
