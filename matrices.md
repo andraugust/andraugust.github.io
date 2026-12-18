@@ -157,7 +157,7 @@ So $$A^+$$ does its best to recover $$x$$ despite $$A$$ throwing information awa
 
 ## Diagonalization
 
-Linear maps are basis-independent---they send the same input vectors to the same output vectors regardless of which basis we use. But the way the map is *represented*, i.e., the numbers in the matrix, generally changes with basis, as does the representation of the vectors themselves.
+Linear maps are basis-independent---they send the same input vectors to the same output vectors regardless of which basis is used. But the way the map is *represented*, i.e., the numbers in the matrix, generally changes with basis, as does the representation of the vectors themselves.
 
 For example, consider
 
@@ -183,7 +183,7 @@ e_1' = \begin{pmatrix} -1 \\ 2 \end{pmatrix}, \qquad e_2' = \begin{pmatrix} 1 \\
 $$
 
 
-What does $$A$$ look like in the new basis? To find out, observe that no matter which basis we use an arbitrary vector $$u$$ is still the same vector:
+What does $$A$$ look like in the new basis? To find out, observe that an arbitrary vector $$u$$ is still the same vector no matter which basis we use:
 
 
 $$
@@ -195,7 +195,7 @@ u &= x_1 e_1 + x_2 e_2 = x'_1 e'_1 + x'_2 e'_2 \\
 $$
 
 
-So to find the representation of $$A$$ in the new basis we do
+To find the representation of $$A$$ in the new basis we do
 
 
 $$
@@ -207,7 +207,7 @@ Ax &= y \\
 $$
 
 
-For the example matrix above we get
+The example matrix above turns into
 
 
 $$
@@ -220,7 +220,7 @@ So two matrices can look different on the surface but actually implement the sam
 1. Do there exist bases where a matrix is diagonal? If yes, it would greatly simplify calculations because diagonal matrices decouple variables.
 2. Given two matrices in different bases, can we determine if they represent the same map? In other words, are the matrices *similar*.
 
-These seemingly unrelated questions turn out to have a related answer. I'll start with the first one because it's relatively easy: to diagonalize we set $$A'$$ to a diagonal matrix $$\Lambda$$ and solve for the corresponding basis transformation $$V$$. This gives us
+These seemingly unrelated questions turn out to have a related answer. I'll start with the first one because it's relatively easy: to diagonalize we change $$A'$$ to a diagonal matrix $$\Lambda$$ and solve for the corresponding basis transformation $$V$$. This gives us
 
 
 $$
@@ -236,7 +236,7 @@ Av_i = \lambda_i v
 $$
 
 
-where $$v_i$$ are the columns of $$V$$ called **eigenvectors**, and $$\lambda_i$$ are the diagonal elements of $$\Lambda$$ called **eigenvalues**. To find $$\{(v_i,\lambda_i)\}$$ we start by writing $$(A-\lambda I)v = 0$$. This shows us that $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v \mapsto 0$$ and $$0 \mapsto 0$$, so $$A- \lambda I$$ is singular. Singular matrices have $$\det=0$$ so we can write
+where $$v_i$$ are the columns of $$V$$ called **eigenvectors**, and $$\lambda_i$$ are the diagonal elements of $$\Lambda$$ called **eigenvalues**. To find $$\{(v_i,\lambda_i)\}$$ we start by writing $$(A-\lambda I)v = 0$$. This shows us that $$A-\lambda I$$ maps multiple inputs to the same output, namely $$v \mapsto 0$$ and $$0 \mapsto 0$$, so $$A- \lambda I$$ is singular and singular matrices have $$\det=0$$ so we can write
 
 
 $$
@@ -262,7 +262,7 @@ $$
 $$
 
 
-This matrix has characteristic equation $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so it's not diagonalizable. This result suggests that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
+This matrix has characteristic polynomial $$(1-\lambda)^2=0$$, so its eigenvalue is $$1$$ and the corresponding eigenvector is $$(1,0)^\top$$. We need two eigenvectors to build $$V$$, so it's not diagonalizable. This result suggests that $$<n \,\text{eigenvalues} \implies <n \,\text{eigenvectors} \implies \text{not diagonalizable}$$, but that's not true in general. For example, consider
 
 
 $$
@@ -328,7 +328,7 @@ v_{\lambda=2} = \begin{pmatrix} 1 \\ 0 \\ 1 \end{pmatrix}
 $$
 
 
-To makeup for the deficiency, we define the second **generalized eigenvector** as the one that maps to it:
+To make up for the deficiency, we define the second **generalized eigenvector** as the one that maps to the first:
 
 
 $$
@@ -389,9 +389,9 @@ J_k(\lambda) = \begin{pmatrix}
 $$
 
 
-Jordan form is useful because it facilitates calculations much like $$\Lambda$$ does, but it also allows us to answer the question posed earlier: *Can we determine if two matrices are similar?*. 
+Jordan form is useful because it facilitates calculations much like $$\Lambda$$ does, but it also allows us to answer the question posed earlier: *Can we determine if two matrices are similar?*
 
-If we have the basis transformation $$E$$, the answer is easy, just check if $$A = EBE^{-1}$$. If we don't have $$E$$ the question becomes, does one exist such that $$A=EBE^{-1}$$? The trick to answering this is to represent $$A$$ and $$B$$ in a common form and see if they're the same there---the Jordan basis works for this. If $$A$$ and $$B$$ have the same $$J$$ then they're similar.
+If we have the basis transformation $$E$$, the answer is easy, just check if $$A = EBE^{-1}$$. If we don't have $$E$$ the question becomes, does one exist such that $$A=EBE^{-1}$$? The trick to answering this is to represent $$A$$ and $$B$$ in a common form and see if they're the same there---the Jordan basis works for this. If $$A$$ and $$B$$ have the same $$J$$, they're similar.
 
 
 
